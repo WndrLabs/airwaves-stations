@@ -109,18 +109,6 @@
    "why": "website, only one of that name"
   }
  },
- "ba9d204c-0c81-4450-86c3-cde631e492be": {
-  "name": "LITTORAL FM Perpignan",
-  "homepage": "https://littoral.fm/",
-  "checked": "2026-11-09",
-  "match": {
-   "id": "s75555",
-   "name": "Littoral FM Perpignan",
-   "location": "Narbonne, France",
-   "logo": "https://cdn-profiles.tunein.com/s75555/images/logoq.jpg?t=637441765070000000",
-   "why": "website, only one of that name"
-  }
- },
  "2596606e-b454-11e9-acb2-52543be04c81": {
   "name": "Radio 17bis",
   "homepage": "http://www.dixseptbis.com/",
@@ -130,6 +118,18 @@
    "name": "Radio 17 bis",
    "location": "France",
    "logo": "https://cdn-radiotime-logos.tunein.com/s253209q.png",
+   "why": "website, only one of that name"
+  }
+ },
+ "ba9d204c-0c81-4450-86c3-cde631e492be": {
+  "name": "LITTORAL FM Perpignan",
+  "homepage": "https://littoral.fm/",
+  "checked": "2026-11-09",
+  "match": {
+   "id": "s75555",
+   "name": "Littoral FM Perpignan",
+   "location": "Narbonne, France",
+   "logo": "https://cdn-profiles.tunein.com/s75555/images/logoq.jpg?t=637441765070000000",
    "why": "website, only one of that name"
   }
  },
@@ -175,12 +175,6 @@
    "why": "website"
   }
  },
- "378e44cb-c6be-445e-bcd9-dd6c4fdbd0eb": {
-  "name": "#1 Splash Jazz",
-  "homepage": "https://www.splashradio.eu/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "038c8fb4-6939-11e9-af37-52543be04c81": {
   "name": "..87,5!. Nantes",
   "homepage": "https://875naoned.wixsite.com/radio",
@@ -192,6 +186,12 @@
   "homepage": "https://www.classicfm.fr/",
   "checked": "2026-11-08",
   "reason": "none in its country"
+ },
+ "378e44cb-c6be-445e-bcd9-dd6c4fdbd0eb": {
+  "name": "#1 Splash Jazz",
+  "homepage": "https://www.splashradio.eu/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
  },
  "c31f994e-6669-11e8-b15b-52543be04c81": {
   "name": "Radio Doudou",
@@ -368,12 +368,6 @@
    "why": "website, only one of that name"
   }
  },
- "9628a1ee-0601-11e8-ae97-52543be04c81": {
-  "name": "2000 FM - RnB & Hip-Hop",
-  "homepage": "http://www.2000fm.net/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "934d1811-3412-4d2d-86c8-dd1d8fbb51a7": {
   "name": "101 SMOOTH JAZZ MELLOW MIX",
   "homepage": "http://www.101smoothjazz.com/mellow.html",
@@ -385,6 +379,12 @@
    "logo": "https://cdn-profiles.tunein.com/s255925/images/logoq.jpg?t=636590623607330000",
    "why": "website, only one of that name"
   }
+ },
+ "9628a1ee-0601-11e8-ae97-52543be04c81": {
+  "name": "2000 FM - RnB & Hip-Hop",
+  "homepage": "http://www.2000fm.net/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
  },
  "9638a3a5-0601-11e8-ae97-52543be04c81": {
   "name": "181.FM - 90's Country",
@@ -422,12 +422,6 @@
    "why": "website, only one of that name"
   }
  },
- "6325b56f-42b9-45d4-8e21-4a3b03791bbf": {
-  "name": "WEOW FM 92.7",
-  "homepage": "http://www.weow927.com/",
-  "checked": "2026-12-06",
-  "reason": "no station of that name"
- },
  "c550de06-48be-11e8-b1b0-52543be04c81": {
   "name": "Hot 108 JAMZ",
   "homepage": "http://hot108.com/",
@@ -439,6 +433,12 @@
    "logo": "https://cdn-profiles.tunein.com/s18733/images/logoq.png?t=638175842780000000",
    "why": "website, only one of that name"
   }
+ },
+ "6325b56f-42b9-45d4-8e21-4a3b03791bbf": {
+  "name": "WEOW FM 92.7",
+  "homepage": "http://www.weow927.com/",
+  "checked": "2026-12-06",
+  "reason": "no station of that name"
  },
  "960d2014-0601-11e8-ae97-52543be04c81": {
   "name": ".977 Comedy",
@@ -476,18 +476,6 @@
    "why": "website, only one of that name"
   }
  },
- "960ddb70-0601-11e8-ae97-52543be04c81": {
-  "name": "181.FM - Awesome 80's",
-  "homepage": "http://www.181.fm/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s55018",
-   "name": "181.FM Awesome 80's",
-   "location": "US",
-   "logo": "https://cdn-radiotime-logos.tunein.com/s55018q.png",
-   "why": "website, only one of that name"
-  }
- },
  "963f9bfc-0601-11e8-ae97-52543be04c81": {
   "name": "PulseEDM Dance Music Radio",
   "homepage": "http://www.pulseedm.com/",
@@ -500,17 +488,23 @@
    "why": "website, only one of that name"
   }
  },
+ "960ddb70-0601-11e8-ae97-52543be04c81": {
+  "name": "181.FM - Awesome 80's",
+  "homepage": "http://www.181.fm/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s55018",
+   "name": "181.FM Awesome 80's",
+   "location": "US",
+   "logo": "https://cdn-radiotime-logos.tunein.com/s55018q.png",
+   "why": "website, only one of that name"
+  }
+ },
  "dc7e3511-79b2-41f5-8b1f-a6e8098fcda4": {
   "name": "ROCK FM Classic Rock",
   "homepage": "http://www.my-radios.com/es/radio/escuchar/30420/ROCK-FM-CLASSIC-ROCK",
   "checked": "2026-11-08",
   "reason": "none in its country"
- },
- "c46731e7-4163-4175-8b0d-4c512de020ef": {
-  "name": "Old School Hip Hop - Urbanradio.com",
-  "homepage": null,
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
  },
  "962af33f-0601-11e8-ae97-52543be04c81": {
   "name": "181.FM - The Rock! (HardRock)",
@@ -521,30 +515,6 @@
    "name": "181.FM The Rock! (Hard Rock)",
    "location": "US",
    "logo": "https://cdn-radiotime-logos.tunein.com/s126795q.png",
-   "why": "website, only one of that name"
-  }
- },
- "9637d635-0601-11e8-ae97-52543be04c81": {
-  "name": "181.FM - 80's HairBand",
-  "homepage": "http://www.181.fm/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s90443",
-   "name": "181.FM 80's Hairband",
-   "location": "US",
-   "logo": "https://cdn-radiotime-logos.tunein.com/s90443q.png",
-   "why": "website, only one of that name"
-  }
- },
- "9638a4fb-0601-11e8-ae97-52543be04c81": {
-  "name": "181.FM - 90's Alternative",
-  "homepage": "http://www.181.fm/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s90415",
-   "name": "181.FM 90's Alternative",
-   "location": "US",
-   "logo": "https://cdn-radiotime-logos.tunein.com/s90415q.png",
    "why": "website, only one of that name"
   }
  },
@@ -560,11 +530,41 @@
    "why": "website, only one of that name"
   }
  },
+ "9638a4fb-0601-11e8-ae97-52543be04c81": {
+  "name": "181.FM - 90's Alternative",
+  "homepage": "http://www.181.fm/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s90415",
+   "name": "181.FM 90's Alternative",
+   "location": "US",
+   "logo": "https://cdn-radiotime-logos.tunein.com/s90415q.png",
+   "why": "website, only one of that name"
+  }
+ },
  "e2f8a671-835a-4223-ad0f-33ac7aa9ed05": {
   "name": "DnB&EDM",
   "homepage": "https://edmdnb.com/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
+ },
+ "c46731e7-4163-4175-8b0d-4c512de020ef": {
+  "name": "Old School Hip Hop - Urbanradio.com",
+  "homepage": null,
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "9637d635-0601-11e8-ae97-52543be04c81": {
+  "name": "181.FM - 80's HairBand",
+  "homepage": "http://www.181.fm/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s90443",
+   "name": "181.FM 80's Hairband",
+   "location": "US",
+   "logo": "https://cdn-radiotime-logos.tunein.com/s90443q.png",
+   "why": "website, only one of that name"
+  }
  },
  "960cb16e-0601-11e8-ae97-52543be04c81": {
   "name": "181.FM - Real Country",
@@ -591,12 +591,6 @@
   },
   "reason": "placeholder"
  },
- "a722ad53-b10d-4087-85d8-5fabe061f758": {
-  "name": "The Independent FM",
-  "homepage": "https://www.radioking.com/radio/the-independent-fm-1",
-  "checked": "2026-11-08",
-  "reason": "nothing confirms it"
- },
  "9620898c-0601-11e8-ae97-52543be04c81": {
   "name": "181.FM - The Mix",
   "homepage": "http://www.181.fm/",
@@ -608,6 +602,12 @@
    "logo": "https://cdn-radiotime-logos.tunein.com/s90417q.png",
    "why": "website, only one of that name"
   }
+ },
+ "a722ad53-b10d-4087-85d8-5fabe061f758": {
+  "name": "The Independent FM",
+  "homepage": "https://www.radioking.com/radio/the-independent-fm-1",
+  "checked": "2026-11-08",
+  "reason": "nothing confirms it"
  },
  "960761d5-0601-11e8-ae97-52543be04c81": {
   "name": ".977 90s",
@@ -627,11 +627,17 @@
    "why": "website, only one of that name"
   }
  },
- "0f61c98f-b394-4d61-adcb-827021c29f93": {
-  "name": "All Underground Hip Hop Radio",
-  "homepage": "https://musizman46.wixsite.com/allundergroundhiphop",
+ "96191df4-0601-11e8-ae97-52543be04c81": {
+  "name": "181.FM - Soul",
+  "homepage": "http://www.181.fm/",
   "checked": "2026-11-08",
-  "reason": "nothing confirms it"
+  "match": {
+   "id": "s90407",
+   "name": "181.FM Soul",
+   "location": "US",
+   "logo": "https://cdn-profiles.tunein.com/s90407/images/logoq.png?t=637890262710000000",
+   "why": "website, only one of that name"
+  }
  },
  "961fa34a-0601-11e8-ae97-52543be04c81": {
   "name": "181.FM - Classic Hits 181",
@@ -645,17 +651,11 @@
    "why": "website, only one of that name"
   }
  },
- "96191df4-0601-11e8-ae97-52543be04c81": {
-  "name": "181.FM - Soul",
-  "homepage": "http://www.181.fm/",
+ "0f61c98f-b394-4d61-adcb-827021c29f93": {
+  "name": "All Underground Hip Hop Radio",
+  "homepage": "https://musizman46.wixsite.com/allundergroundhiphop",
   "checked": "2026-11-08",
-  "match": {
-   "id": "s90407",
-   "name": "181.FM Soul",
-   "location": "US",
-   "logo": "https://cdn-profiles.tunein.com/s90407/images/logoq.png?t=637890262710000000",
-   "why": "website, only one of that name"
-  }
+  "reason": "nothing confirms it"
  },
  "962288c2-0601-11e8-ae97-52543be04c81": {
   "name": "181.FM - The Heart (Love Songs)",
@@ -667,6 +667,18 @@
    "location": "US",
    "logo": "https://cdn-radiotime-logos.tunein.com/s55023q.png",
    "why": "website, only one of that name"
+  }
+ },
+ "dc5b2464-f1c5-402f-af4a-e39a6d063d00": {
+  "name": "The Jazz Groove (West)",
+  "homepage": "https://jazzgroove.org/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s138946",
+   "name": "The Jazz Groove",
+   "location": "San Francisco, CA",
+   "logo": "https://cdn-profiles.tunein.com/s138946/images/logoq.png?t=637707999350000000",
+   "why": "website"
   }
  },
  "962f8fe4-0601-11e8-ae97-52543be04c81": {
@@ -693,18 +705,6 @@
    "why": "website, only one of that name"
   }
  },
- "dc5b2464-f1c5-402f-af4a-e39a6d063d00": {
-  "name": "The Jazz Groove (West)",
-  "homepage": "https://jazzgroove.org/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s138946",
-   "name": "The Jazz Groove",
-   "location": "San Francisco, CA",
-   "logo": "https://cdn-profiles.tunein.com/s138946/images/logoq.png?t=637707999350000000",
-   "why": "website"
-  }
- },
  "4d0e856c-3766-41a3-9c89-fc947611ff11": {
   "name": "GotRadio - Top 40",
   "homepage": "http://www.gotradio.com/",
@@ -716,18 +716,6 @@
    "logo": "https://cdn-profiles.tunein.com/s49697/images/logoq.png?t=639238168450000000",
    "why": "website, only one of that name"
   }
- },
- "e3e406b3-1500-4b77-93a6-80fa6eab70a6": {
-  "name": "Deeper Shades Of House",
-  "homepage": "https://www.deepershades.net/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "9d5a5d73-f563-4f60-934d-dc9452e2ea0a": {
-  "name": "80 HITS",
-  "homepage": "https://laut.fm/80sexitos",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
  },
  "738363a2-edee-4ac6-b110-2ef70c4d06b9": {
   "name": "GotRadio - 90s Alternative",
@@ -741,6 +729,12 @@
    "why": "website, only one of that name"
   }
  },
+ "e3e406b3-1500-4b77-93a6-80fa6eab70a6": {
+  "name": "Deeper Shades Of House",
+  "homepage": "https://www.deepershades.net/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
  "9638bd5f-0601-11e8-ae97-52543be04c81": {
   "name": "181.FM - Fusion Jazz",
   "homepage": "http://www.181.fm/",
@@ -752,6 +746,12 @@
    "logo": "https://cdn-radiotime-logos.tunein.com/s90498q.png",
    "why": "website, only one of that name"
   }
+ },
+ "9d5a5d73-f563-4f60-934d-dc9452e2ea0a": {
+  "name": "80 HITS",
+  "homepage": "https://laut.fm/80sexitos",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
  },
  "9612358a-0601-11e8-ae97-52543be04c81": {
   "name": "181.FM - Power 181 (Top 40)",
@@ -765,11 +765,23 @@
    "why": "website, only one of that name"
   }
  },
- "9fd1acea-3fcb-4e44-914a-116990ba0e96": {
-  "name": "181.FM - Old School HipHop/RnB",
-  "homepage": "http://listen.181fm.com/181-oldschool_128k.mp3",
+ "961f28c0-0601-11e8-ae97-52543be04c81": {
+  "name": "181.FM - Chilled Out",
+  "homepage": "http://www.181.fm/",
   "checked": "2026-11-08",
-  "reason": "nothing confirms it"
+  "match": {
+   "id": "s90476",
+   "name": "181.FM Chilled Out",
+   "location": "US",
+   "logo": "https://cdn-radiotime-logos.tunein.com/s90476q.png",
+   "why": "website, only one of that name"
+  }
+ },
+ "20f1210c-674e-46b5-aeed-1b0c2be7b853": {
+  "name": "CROONER radio Frank Sinatra",
+  "homepage": "http://croonerradio_franksinatra.ice.infomaniak.ch/croonerradio-franksinatra-midfi.mp3",
+  "checked": "2026-11-08",
+  "reason": "none in its country"
  },
  "9648c332-0601-11e8-ae97-52543be04c81": {
   "name": "Best Net Radio - Country Oldies",
@@ -780,6 +792,12 @@
  "95912a6e-9de0-4b3b-b120-c9988d70d4a8": {
   "name": "CHICAGO HOUSE",
   "homepage": null,
+  "checked": "2026-11-08",
+  "reason": "nothing confirms it"
+ },
+ "9fd1acea-3fcb-4e44-914a-116990ba0e96": {
+  "name": "181.FM - Old School HipHop/RnB",
+  "homepage": "http://listen.181fm.com/181-oldschool_128k.mp3",
   "checked": "2026-11-08",
   "reason": "nothing confirms it"
  },
@@ -801,11 +819,11 @@
    "why": "website, only one of that name"
   }
  },
- "20f1210c-674e-46b5-aeed-1b0c2be7b853": {
-  "name": "CROONER radio Frank Sinatra",
-  "homepage": "http://croonerradio_franksinatra.ice.infomaniak.ch/croonerradio-franksinatra-midfi.mp3",
+ "3904e33b-d230-43da-8114-e1ea97485ace": {
+  "name": "95.7 That Station",
+  "homepage": "https://thatstation.net/",
   "checked": "2026-11-08",
-  "reason": "none in its country"
+  "reason": "no station of that name"
  },
  "961df1e3-0601-11e8-ae97-52543be04c81": {
   "name": "181.FM - Mellow Gold",
@@ -816,24 +834,6 @@
    "name": "181.FM Mellow Gold",
    "location": "US",
    "logo": "https://cdn-radiotime-logos.tunein.com/s90408q.png",
-   "why": "website, only one of that name"
-  }
- },
- "3904e33b-d230-43da-8114-e1ea97485ace": {
-  "name": "95.7 That Station",
-  "homepage": "https://thatstation.net/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "9638a79d-0601-11e8-ae97-52543be04c81": {
-  "name": "181.FM - UK top 40",
-  "homepage": "http://www.181.fm/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s126794",
-   "name": "181.FM UK Top 40",
-   "location": "US",
-   "logo": "https://cdn-radiotime-logos.tunein.com/s126794q.png",
    "why": "website, only one of that name"
   }
  },
@@ -849,15 +849,15 @@
    "why": "website"
   }
  },
- "961f28c0-0601-11e8-ae97-52543be04c81": {
-  "name": "181.FM - Chilled Out",
+ "9638a79d-0601-11e8-ae97-52543be04c81": {
+  "name": "181.FM - UK top 40",
   "homepage": "http://www.181.fm/",
   "checked": "2026-11-08",
   "match": {
-   "id": "s90476",
-   "name": "181.FM Chilled Out",
+   "id": "s126794",
+   "name": "181.FM UK Top 40",
    "location": "US",
-   "logo": "https://cdn-radiotime-logos.tunein.com/s90476q.png",
+   "logo": "https://cdn-radiotime-logos.tunein.com/s126794q.png",
    "why": "website, only one of that name"
   }
  },
@@ -866,6 +866,60 @@
   "homepage": "http://www.xpn.org/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
+ },
+ "962634a8-0601-11e8-ae97-52543be04c81": {
+  "name": "WFYI 90.1 Indianapolis, IN",
+  "homepage": "http://www.wfyi.org/radio/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "9638ad44-0601-11e8-ae97-52543be04c81": {
+  "name": "181.FM - The Buzz (Alt. Rock)",
+  "homepage": "http://www.181.fm/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s55020",
+   "name": "181.FM The Buzz (Alt. Rock)",
+   "location": "US",
+   "logo": "https://cdn-radiotime-logos.tunein.com/s55020q.png",
+   "why": "website, only one of that name"
+  }
+ },
+ "9628a108-0601-11e8-ae97-52543be04c81": {
+  "name": "2000 FM - Hard Rock",
+  "homepage": "http://www.2000fm.net/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "9638bbf8-0601-11e8-ae97-52543be04c81": {
+  "name": "181.FM - Techno Club",
+  "homepage": "http://www.181.fm/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s90494",
+   "name": "181.FM Techno Club",
+   "location": "US",
+   "logo": "https://cdn-radiotime-logos.tunein.com/s90494q.png",
+   "why": "website, only one of that name"
+  }
+ },
+ "9629ca98-0601-11e8-ae97-52543be04c81": {
+  "name": "WKCR 89.9 Columbia University - New York, NY",
+  "homepage": "https://www.cc-seas.columbia.edu/wkcr/",
+  "checked": "2026-11-21",
+  "reason": "no station of that name"
+ },
+ "9638ba96-0601-11e8-ae97-52543be04c81": {
+  "name": "181.FM - Acid Jazz",
+  "homepage": "http://www.181.fm/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s90503",
+   "name": "181.FM Acid Jazz",
+   "location": "US",
+   "logo": "https://cdn-radiotime-logos.tunein.com/s90503q.png",
+   "why": "website, only one of that name"
+  }
  },
  "9614c829-0601-11e8-ae97-52543be04c81": {
   "name": "181.FM - True R&B",
@@ -885,54 +939,6 @@
   "checked": "2026-11-08",
   "reason": "none in its country"
  },
- "9638ad44-0601-11e8-ae97-52543be04c81": {
-  "name": "181.FM - The Buzz (Alt. Rock)",
-  "homepage": "http://www.181.fm/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s55020",
-   "name": "181.FM The Buzz (Alt. Rock)",
-   "location": "US",
-   "logo": "https://cdn-radiotime-logos.tunein.com/s55020q.png",
-   "why": "website, only one of that name"
-  }
- },
- "9628a2d4-0601-11e8-ae97-52543be04c81": {
-  "name": "2000 FM - Top 40",
-  "homepage": "http://www.2000fm.net/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "9638ba96-0601-11e8-ae97-52543be04c81": {
-  "name": "181.FM - Acid Jazz",
-  "homepage": "http://www.181.fm/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s90503",
-   "name": "181.FM Acid Jazz",
-   "location": "US",
-   "logo": "https://cdn-radiotime-logos.tunein.com/s90503q.png",
-   "why": "website, only one of that name"
-  }
- },
- "962634a8-0601-11e8-ae97-52543be04c81": {
-  "name": "WFYI 90.1 Indianapolis, IN",
-  "homepage": "http://www.wfyi.org/radio/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "9629ca98-0601-11e8-ae97-52543be04c81": {
-  "name": "WKCR 89.9 Columbia University - New York, NY",
-  "homepage": "https://www.cc-seas.columbia.edu/wkcr/",
-  "checked": "2026-11-21",
-  "reason": "no station of that name"
- },
- "9628a108-0601-11e8-ae97-52543be04c81": {
-  "name": "2000 FM - Hard Rock",
-  "homepage": "http://www.2000fm.net/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "570f072b-065e-4762-9c10-216a03fafa4e": {
   "name": "Narmak",
   "homepage": "http://www.radionarmak.com/",
@@ -951,17 +957,11 @@
    "why": "website, only one of that name"
   }
  },
- "9638bbf8-0601-11e8-ae97-52543be04c81": {
-  "name": "181.FM - Techno Club",
-  "homepage": "http://www.181.fm/",
+ "9628a2d4-0601-11e8-ae97-52543be04c81": {
+  "name": "2000 FM - Top 40",
+  "homepage": "http://www.2000fm.net/",
   "checked": "2026-11-08",
-  "match": {
-   "id": "s90494",
-   "name": "181.FM Techno Club",
-   "location": "US",
-   "logo": "https://cdn-radiotime-logos.tunein.com/s90494q.png",
-   "why": "website, only one of that name"
-  }
+  "reason": "no station of that name"
  },
  "bb136406-1319-11ea-a87e-52543be04c81": {
   "name": "Hawaiian Rainbow",
@@ -1023,24 +1023,6 @@
    "why": "website, only one of that name"
   }
  },
- "79e04d78-8c37-4083-9c70-caa009f84217": {
-  "name": "Radio Mirchi Bay Area",
-  "homepage": "https://mirchi.in/radio/SFO_HIN_PST",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "18e31f25-53c8-4213-a1ec-dccc0443a788": {
-  "name": "KCRW ECLECTIC 24",
-  "homepage": "https://www.kcrw.com/music/shows/eclectic24",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s25510",
-   "name": "KCRW Eclectic24",
-   "location": "Los Angeles, CA",
-   "logo": "https://cdn-profiles.tunein.com/s25510/images/logoq.png?t=637873210790000000",
-   "why": "website, only one of that name"
-  }
- },
  "318e5292-4dbf-4045-9d90-a86f2cfe9ff1": {
   "name": "GotRadio - Soft Rock Café",
   "homepage": "https://gotradio.com/music/",
@@ -1053,35 +1035,11 @@
    "why": "website, only one of that name"
   }
  },
- "961eb718-0601-11e8-ae97-52543be04c81": {
-  "name": "Super Throwback Party Radio",
-  "homepage": "http://www.superthrowbackparty.net/",
+ "79e04d78-8c37-4083-9c70-caa009f84217": {
+  "name": "Radio Mirchi Bay Area",
+  "homepage": "https://mirchi.in/radio/SFO_HIN_PST",
   "checked": "2026-11-08",
   "reason": "no station of that name"
- },
- "9638a655-0601-11e8-ae97-52543be04c81": {
-  "name": "181.FM - 90's Dance",
-  "homepage": "http://www.181.fm/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s192770",
-   "name": "181.FM 90s Dance",
-   "location": "US",
-   "logo": "https://cdn-radiotime-logos.tunein.com/s192770q.png",
-   "why": "website, only one of that name"
-  }
- },
- "9633a7d4-0601-11e8-ae97-52543be04c81": {
-  "name": "181.FM - Front Porch (Bluegrass)",
-  "homepage": "http://www.181.fm/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s55024",
-   "name": "181.FM Front Porch (Bluegrass)",
-   "location": "US",
-   "logo": "https://cdn-radiotime-logos.tunein.com/s55024q.png",
-   "why": "website, only one of that name"
-  }
  },
  "0bb84fe1-e899-11e9-a96c-52543be04c81": {
   "name": "dublab",
@@ -1095,6 +1053,24 @@
    "why": "website, only one of that name"
   }
  },
+ "18e31f25-53c8-4213-a1ec-dccc0443a788": {
+  "name": "KCRW ECLECTIC 24",
+  "homepage": "https://www.kcrw.com/music/shows/eclectic24",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s25510",
+   "name": "KCRW Eclectic24",
+   "location": "Los Angeles, CA",
+   "logo": "https://cdn-profiles.tunein.com/s25510/images/logoq.png?t=637873210790000000",
+   "why": "website, only one of that name"
+  }
+ },
+ "961eb718-0601-11e8-ae97-52543be04c81": {
+  "name": "Super Throwback Party Radio",
+  "homepage": "http://www.superthrowbackparty.net/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
  "16ad6c66-f145-4c6d-8315-d54533479710": {
   "name": "Planet HipHop (MRG.fm)",
   "homepage": "https://www.mrg.fm/",
@@ -1104,6 +1080,18 @@
    "name": "Planet Hip Hop (MRG.fm)",
    "location": "US",
    "logo": "https://cdn-radiotime-logos.tunein.com/s251716q.png",
+   "why": "website, only one of that name"
+  }
+ },
+ "9638a655-0601-11e8-ae97-52543be04c81": {
+  "name": "181.FM - 90's Dance",
+  "homepage": "http://www.181.fm/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s192770",
+   "name": "181.FM 90s Dance",
+   "location": "US",
+   "logo": "https://cdn-radiotime-logos.tunein.com/s192770q.png",
    "why": "website, only one of that name"
   }
  },
@@ -1119,35 +1107,29 @@
    "why": "website, only one of that name"
   }
  },
+ "9633a7d4-0601-11e8-ae97-52543be04c81": {
+  "name": "181.FM - Front Porch (Bluegrass)",
+  "homepage": "http://www.181.fm/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s55024",
+   "name": "181.FM Front Porch (Bluegrass)",
+   "location": "US",
+   "logo": "https://cdn-radiotime-logos.tunein.com/s55024q.png",
+   "why": "website, only one of that name"
+  }
+ },
  "1e73bd72-0693-442a-b6f6-4983bd4d2cd7": {
   "name": "Synthwave Radio",
   "homepage": "https://www.synthwaveradio.eu/",
   "checked": "2026-11-08",
   "reason": "none in its country"
  },
- "9624b94d-0601-11e8-ae97-52543be04c81": {
-  "name": "181.FM - Energy 93 (Euro EDM)",
-  "homepage": "http://www.181.fm/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "9648c18c-0601-11e8-ae97-52543be04c81": {
   "name": "Best Net Radio - Classic Rock",
   "homepage": "http://www.bestnetradio.com/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
- },
- "96376e0b-0601-11e8-ae97-52543be04c81": {
-  "name": "181.FM - The Office",
-  "homepage": "http://www.181.fm/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s55028",
-   "name": "181.FM The Office",
-   "location": "US",
-   "logo": "https://cdn-radiotime-logos.tunein.com/s55028q.png",
-   "why": "website, only one of that name"
-  }
  },
  "c07d41ed-3746-4ff5-a6b8-cb0581c3b117": {
   "name": "Dark Asylum",
@@ -1166,6 +1148,30 @@
    "logo": "https://cdn-radiotime-logos.tunein.com/s249943q.png",
    "why": "website, only one of that name"
   }
+ },
+ "9624b94d-0601-11e8-ae97-52543be04c81": {
+  "name": "181.FM - Energy 93 (Euro EDM)",
+  "homepage": "http://www.181.fm/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "96376e0b-0601-11e8-ae97-52543be04c81": {
+  "name": "181.FM - The Office",
+  "homepage": "http://www.181.fm/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s55028",
+   "name": "181.FM The Office",
+   "location": "US",
+   "logo": "https://cdn-radiotime-logos.tunein.com/s55028q.png",
+   "why": "website, only one of that name"
+  }
+ },
+ "491fbb30-9a91-44e3-a7d6-0d4d821090b1": {
+  "name": "Magic 80s Florida (128 kbit/s)",
+  "homepage": "https://magicoldiesflorida.com/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
  },
  "960b5a80-0601-11e8-ae97-52543be04c81": {
   "name": "KBOO 90.7 Portland, OR",
@@ -1234,28 +1240,22 @@
    "why": "website, only one of that name"
   }
  },
- "964a1079-0601-11e8-ae97-52543be04c81": {
-  "name": "Give the Drummer Some -- WFMU",
-  "homepage": "https://wfmu.org/playlists/DS",
-  "checked": "2026-11-21",
-  "reason": "no station of that name"
- },
  "b61fbabb-b1c5-4fb9-92ea-8336911ee04d": {
   "name": "Urban Radio - Hip Hop Hits",
   "homepage": "https://superradio.cc/",
   "checked": "2026-11-09",
   "reason": "no station of that name"
  },
- "491fbb30-9a91-44e3-a7d6-0d4d821090b1": {
-  "name": "Magic 80s Florida (128 kbit/s)",
-  "homepage": "https://magicoldiesflorida.com/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "961f96ed-0601-11e8-ae97-52543be04c81": {
   "name": "thejazzgroove.org WEST",
   "homepage": "http://thejazzgroove.org/",
   "checked": "2026-11-09",
+  "reason": "no station of that name"
+ },
+ "964a1079-0601-11e8-ae97-52543be04c81": {
+  "name": "Give the Drummer Some -- WFMU",
+  "homepage": "https://wfmu.org/playlists/DS",
+  "checked": "2026-11-21",
   "reason": "no station of that name"
  },
  "9628b2a0-0601-11e8-ae97-52543be04c81": {
@@ -1270,29 +1270,41 @@
    "why": "website, only one of that name"
   }
  },
+ "4a86f1be-475a-43d4-ba5f-92d326edbea5": {
+  "name": "New Wave - BestNet Radio",
+  "homepage": "https://bestnetradio.com/",
+  "checked": "2026-11-09",
+  "reason": "nothing confirms it"
+ },
  "d09053d9-3766-48fc-9a6b-9db9409bf506": {
   "name": "Funkology Radio",
   "homepage": "https://m.facebook.com/ernie.mitchell.10",
   "checked": "2026-11-09",
   "reason": "nothing confirms it"
  },
- "9636a184-0601-11e8-ae97-52543be04c81": {
-  "name": "181.FM - Trance Jazz",
-  "homepage": "http://www.181.fm/",
-  "checked": "2026-11-09",
-  "match": {
-   "id": "s90499",
-   "name": "181.FM Trance Jazz",
-   "location": "US",
-   "logo": "https://cdn-radiotime-logos.tunein.com/s90499q.png",
-   "why": "website, only one of that name"
-  }
- },
- "4a86f1be-475a-43d4-ba5f-92d326edbea5": {
-  "name": "New Wave - BestNet Radio",
-  "homepage": "https://bestnetradio.com/",
-  "checked": "2026-11-09",
+ "d56f93f8-60eb-42fc-8aeb-ba4095560b6d": {
+  "name": "Slow Jams Radio",
+  "homepage": "https://musizman46.wixsite.com/slowjamsradio",
+  "checked": "2026-11-08",
   "reason": "nothing confirms it"
+ },
+ "473aa701-43bd-4399-86aa-d58bf430b481": {
+  "name": "Guitar Genius",
+  "homepage": "https://gotradio.com/music/",
+  "checked": "2026-11-09",
+  "reason": "no station of that name"
+ },
+ "9a463afd-f678-427d-af5e-963de3004445": {
+  "name": "SFLINY 80s Hits",
+  "homepage": "http://ec4.yesstreaming.net:2560/",
+  "checked": "2026-11-09",
+  "reason": "no station of that name"
+ },
+ "9b71a2f6-1c91-4242-baa1-fa750ef366e4": {
+  "name": "GotRadio - OG's Hip Hop and RnB",
+  "homepage": "https://pureplay.cdnstream1.com/6045_128.mp3",
+  "checked": "2026-11-09",
+  "reason": "no station of that name"
  },
  "29f6e81f-48c5-4486-8e6f-211505e47507": {
   "name": "JPop Powerplay Kawaii",
@@ -1305,12 +1317,6 @@
   "homepage": "https://bestnetradio.com/#",
   "checked": "2026-11-09",
   "reason": "no station of that name"
- },
- "d56f93f8-60eb-42fc-8aeb-ba4095560b6d": {
-  "name": "Slow Jams Radio",
-  "homepage": "https://musizman46.wixsite.com/slowjamsradio",
-  "checked": "2026-11-08",
-  "reason": "nothing confirms it"
  },
  "56c00295-cb2c-41e5-a237-10ff8804c7db": {
   "name": "Sfliny 70's and 80's Hits",
@@ -1336,17 +1342,23 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "473aa701-43bd-4399-86aa-d58bf430b481": {
-  "name": "Guitar Genius",
-  "homepage": "https://gotradio.com/music/",
+ "9636a184-0601-11e8-ae97-52543be04c81": {
+  "name": "181.FM - Trance Jazz",
+  "homepage": "http://www.181.fm/",
   "checked": "2026-11-09",
-  "reason": "no station of that name"
+  "match": {
+   "id": "s90499",
+   "name": "181.FM Trance Jazz",
+   "location": "US",
+   "logo": "https://cdn-radiotime-logos.tunein.com/s90499q.png",
+   "why": "website, only one of that name"
+  }
  },
- "9b71a2f6-1c91-4242-baa1-fa750ef366e4": {
-  "name": "GotRadio - OG's Hip Hop and RnB",
-  "homepage": "https://pureplay.cdnstream1.com/6045_128.mp3",
-  "checked": "2026-11-09",
-  "reason": "no station of that name"
+ "0ef85225-d189-4e3b-badd-562459341a87": {
+  "name": "Urban Radio - Gospel Hits",
+  "homepage": "https://superradio.cc/",
+  "checked": "2026-11-08",
+  "reason": "none in its country"
  },
  "9648c0ba-0601-11e8-ae97-52543be04c81": {
   "name": "Best Net Radio - Classic RnB",
@@ -1372,12 +1384,6 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "9a463afd-f678-427d-af5e-963de3004445": {
-  "name": "SFLINY 80s Hits",
-  "homepage": "http://ec4.yesstreaming.net:2560/",
-  "checked": "2026-11-09",
-  "reason": "no station of that name"
- },
  "d5698481-5c1f-4123-8dc3-1983a491ccc1": {
   "name": "Urban Radio - All The Hip Hop Hits",
   "homepage": "https://superradio.cc/",
@@ -1390,12 +1396,6 @@
   "checked": "2026-11-09",
   "reason": "no station of that name"
  },
- "0ef85225-d189-4e3b-badd-562459341a87": {
-  "name": "Urban Radio - Gospel Hits",
-  "homepage": "https://superradio.cc/",
-  "checked": "2026-11-08",
-  "reason": "none in its country"
- },
  "b97c4813-0333-47c0-a969-08b0766aa556": {
   "name": "Jesus Worship Club Radio",
   "homepage": "http://www.jesusworshipclub.com/",
@@ -1407,6 +1407,12 @@
    "logo": "https://cdn-radiotime-logos.tunein.com/s282737q.png",
    "why": "website"
   }
+ },
+ "1321847e-3aad-4f59-aec4-44793c7b1835": {
+  "name": "Northwest Public Broadcasting - News",
+  "homepage": "https://nwpb.org/",
+  "checked": "2026-11-09",
+  "reason": "no station of that name"
  },
  "854c839c-16b0-48cc-9ec5-42e59e6f0daf": {
   "name": "Progressive Voices",
@@ -1431,12 +1437,6 @@
    "logo": "https://cdn-radiotime-logos.tunein.com/s90414q.png",
    "why": "website, only one of that name"
   }
- },
- "1321847e-3aad-4f59-aec4-44793c7b1835": {
-  "name": "Northwest Public Broadcasting - News",
-  "homepage": "https://nwpb.org/",
-  "checked": "2026-11-09",
-  "reason": "no station of that name"
  },
  "1dea8fe8-2e76-11ea-aa0c-52543be04c81": {
   "name": "Joy FM",
@@ -1474,12 +1474,6 @@
   "checked": "2026-11-09",
   "reason": "none in its country"
  },
- "7716ed73-05ad-44da-a309-72e0a969d5d1": {
-  "name": "WXPN HD2 - XPoNential",
-  "homepage": "https://xpn.org/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "20299cef-ff9a-485e-9669-813877811ef1": {
   "name": "GotRadio - Today's Country",
   "homepage": "http://www.gotradio.com/",
@@ -1491,6 +1485,12 @@
    "logo": "https://cdn-profiles.tunein.com/s49678/images/logoq.png?t=639238145010000000",
    "why": "website, only one of that name"
   }
+ },
+ "7716ed73-05ad-44da-a309-72e0a969d5d1": {
+  "name": "WXPN HD2 - XPoNential",
+  "homepage": "https://xpn.org/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
  },
  "947893a5-2fef-4efd-a0eb-9820d7d7411c": {
   "name": "thegreatiamb Kids",
@@ -1546,15 +1546,15 @@
   "checked": "2026-12-04",
   "reason": "no station of that name"
  },
- "df478679-77a2-4e28-b7d7-891719fa4cef": {
-  "name": "Got Radio Downhome Den Bluegrass",
-  "homepage": "https://www.gotradio.com/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "1019f05e-5751-49dc-9a4e-5aef83137613": {
   "name": "WAXX 104..5",
   "homepage": "https://waxxradio.com/shows/104-5-waxx/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "df478679-77a2-4e28-b7d7-891719fa4cef": {
+  "name": "Got Radio Downhome Den Bluegrass",
+  "homepage": "https://www.gotradio.com/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -1582,6 +1582,12 @@
   "checked": "2026-12-04",
   "reason": "no station of that name"
  },
+ "f21294c9-5c03-4d65-9400-3b030a4d0678": {
+  "name": "Angry Kids 24-7 Radio",
+  "homepage": "https://streaming.live365.com/",
+  "checked": "2026-12-11",
+  "reason": "no station of that name"
+ },
  "831f6302-7f05-4367-a521-a7788b86ffb6": {
   "name": "Best Net Radio - Christmas Classics",
   "homepage": "https://bigrradio.cdnstream1.com/",
@@ -1605,6 +1611,18 @@
   "homepage": "https://funky.radio/",
   "checked": "2026-11-09",
   "reason": "none in its country"
+ },
+ "7094b698-b1ac-4f08-a6cd-ac35f906765d": {
+  "name": "CNN International",
+  "homepage": "https://www.cnn.com/",
+  "checked": "2026-12-11",
+  "match": {
+   "id": "s292162",
+   "name": "CNN International",
+   "location": "Atlanta, GA",
+   "logo": "https://cdn-profiles.tunein.com/s292162/images/logoq.png?t=636314004271670000",
+   "why": "only one of that name"
+  }
  },
  "dff67e6d-cd73-4ad4-8698-15e5684e59dd": {
   "name": "Navidad Alma Radio",
@@ -1654,17 +1672,17 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "39c07f86-2d14-469a-994b-968de965e75a": {
-  "name": "Pink Floyd",
-  "homepage": "https://pcradio.ru/",
-  "checked": "2026-11-08",
-  "reason": "none in its country"
- },
  "ceab5124-608a-4eb1-8149-d65829f9a9d7": {
   "name": "Birdsong Radio",
   "homepage": "https://www.birdsong.fm/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
+ },
+ "39c07f86-2d14-469a-994b-968de965e75a": {
+  "name": "Pink Floyd",
+  "homepage": "https://pcradio.ru/",
+  "checked": "2026-11-08",
+  "reason": "none in its country"
  },
  "526b6bad-68f3-4197-9cfa-fa8b341830bb": {
   "name": "MoE Lofi",
@@ -1702,16 +1720,16 @@
   "checked": "2026-11-08",
   "reason": "none in its country"
  },
- "9604400f-2c5a-4462-b290-43c7dcb951c7": {
-  "name": "Linn Radio",
-  "homepage": "https://linn.co.uk/linn-radio",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "b996ea20-7d49-4409-baa6-4d44989dc3d4": {
   "name": "The English 909 Radio",
   "homepage": "https://english909.com/",
   "checked": "2026-11-09",
+  "reason": "no station of that name"
+ },
+ "9604400f-2c5a-4462-b290-43c7dcb951c7": {
+  "name": "Linn Radio",
+  "homepage": "https://linn.co.uk/linn-radio",
+  "checked": "2026-11-08",
   "reason": "no station of that name"
  },
  "dca27db4-05db-4fc6-91fe-5d55992c2339": {
@@ -1720,11 +1738,11 @@
   "checked": "2026-11-08",
   "reason": "none in its country"
  },
- "16584bf8-e3e5-447e-8fe1-dee16cc17268": {
-  "name": "The Prodigy",
-  "homepage": "https://pcradio.ru/",
+ "6dc71790-65af-4557-a940-d8864eb439e6": {
+  "name": "PsyStream",
+  "homepage": "http://psymusic.co.uk/",
   "checked": "2026-11-08",
-  "reason": "none in its country"
+  "reason": "no station of that name"
  },
  "ef93618c-686d-45fb-908e-8da696365f8b": {
   "name": "Diva Radio Disco",
@@ -1732,35 +1750,17 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "6dc71790-65af-4557-a940-d8864eb439e6": {
-  "name": "PsyStream",
-  "homepage": "http://psymusic.co.uk/",
+ "16584bf8-e3e5-447e-8fe1-dee16cc17268": {
+  "name": "The Prodigy",
+  "homepage": "https://pcradio.ru/",
   "checked": "2026-11-08",
-  "reason": "no station of that name"
+  "reason": "none in its country"
  },
  "a1e4582c-af68-41f8-9785-77bd09f0a6b9": {
   "name": "Judas Priest",
   "homepage": "https://pcradio.ru/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
- },
- "bf9bf08f-836d-481f-8837-19e419363fd3": {
-  "name": "TruckStopRadio",
-  "homepage": "https://truckstopradio.co.uk/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s328253",
-   "name": "TruckStopRadio",
-   "location": "Hull, UK",
-   "logo": "https://cdn-profiles.tunein.com/s328253/images/logoq.png?t=638867852560000000",
-   "why": "website, only one of that name"
-  }
- },
- "1d62a120-704a-4285-a574-c17f48b155f8": {
-  "name": "Led Zeppelin",
-  "homepage": "https://pcradio.ru/",
-  "checked": "2026-11-08",
-  "reason": "none in its country"
  },
  "9630aa49-0601-11e8-ae97-52543be04c81": {
   "name": "Q Radio Belfast",
@@ -1774,10 +1774,34 @@
    "why": "website, only one of that name"
   }
  },
+ "bf9bf08f-836d-481f-8837-19e419363fd3": {
+  "name": "TruckStopRadio",
+  "homepage": "https://truckstopradio.co.uk/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s328253",
+   "name": "TruckStopRadio",
+   "location": "Hull, UK",
+   "logo": "https://cdn-profiles.tunein.com/s328253/images/logoq.png?t=638867852560000000",
+   "why": "website, only one of that name"
+  }
+ },
+ "4ff45fd0-1ecb-4611-8d2d-38ff54dfcd54": {
+  "name": "5 Rivers radio",
+  "homepage": "https://onlineradiobox.com/json/uk/5rivers/play?platform=web",
+  "checked": "2026-12-11",
+  "reason": "no station of that name"
+ },
  "2e79d453-28ec-45d2-b511-e9d5f8055f28": {
   "name": "Ozzy Osbourne",
   "homepage": "https://pcradio.ru/",
   "checked": "2026-11-09",
+  "reason": "none in its country"
+ },
+ "1d62a120-704a-4285-a574-c17f48b155f8": {
+  "name": "Led Zeppelin",
+  "homepage": "https://pcradio.ru/",
+  "checked": "2026-11-08",
   "reason": "none in its country"
  },
  "36a2a1f9-6914-437b-b95b-f622f965a840": {
@@ -1798,6 +1822,12 @@
   "checked": "2026-11-08",
   "reason": "none in its country"
  },
+ "bab974f5-7ba2-4f4d-8dfb-9b462c5079fa": {
+  "name": "Nazareth",
+  "homepage": "https://pcradio.ru/",
+  "checked": "2026-11-08",
+  "reason": "none in its country"
+ },
  "d3fced30-5c36-4889-a30c-763e65c68c6e": {
   "name": "Gem Radio Gold",
   "homepage": "http://gemradio.co.uk/",
@@ -1810,28 +1840,16 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "995c536d-b45f-4681-920b-3d4bd9661a1b": {
-  "name": "Asian Star Radio",
-  "homepage": "https://radio.canstream.co.uk:9067/live.mp3",
-  "checked": "2026-12-07",
-  "reason": "no station of that name"
- },
  "77461b3b-d41e-4794-9884-6b9a2361ba70": {
   "name": "Bradford Asian Radio",
   "homepage": "https://cast1.asurahosting.com/proxy/bradford/stream",
   "checked": "2026-11-23",
   "reason": "no station of that name"
  },
- "bab974f5-7ba2-4f4d-8dfb-9b462c5079fa": {
-  "name": "Nazareth",
-  "homepage": "https://pcradio.ru/",
-  "checked": "2026-11-08",
-  "reason": "none in its country"
- },
- "7d2b22a8-a65b-11e9-a787-52543be04c81": {
-  "name": "TWR UK",
-  "homepage": "https://www.twr.org.uk/",
-  "checked": "2026-11-08",
+ "995c536d-b45f-4681-920b-3d4bd9661a1b": {
+  "name": "Asian Star Radio",
+  "homepage": "https://radio.canstream.co.uk:9067/live.mp3",
+  "checked": "2026-12-07",
   "reason": "no station of that name"
  },
  "4b137d96-506f-4b0e-ad9f-744fd29a865d": {
@@ -1843,6 +1861,12 @@
  "59f1bc64-74af-4ae9-9525-2b637242e930": {
   "name": "deepvib uk",
   "homepage": "http://deepvibes.co.uk/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "7d2b22a8-a65b-11e9-a787-52543be04c81": {
+  "name": "TWR UK",
+  "homepage": "https://www.twr.org.uk/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -1865,15 +1889,15 @@
   },
   "reason": "placeholder"
  },
- "43bea4e8-bd68-4894-8b22-29b3696f08a3": {
-  "name": "TK Radio 80's",
-  "homepage": "http://www.tktechnicals.co.uk/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "73a8b977-e880-11e8-a9be-52543be04c81": {
   "name": "Cross Rhythms City Radio",
   "homepage": "http://www.crossrhythms.co.uk/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "43bea4e8-bd68-4894-8b22-29b3696f08a3": {
+  "name": "TK Radio 80's",
+  "homepage": "http://www.tktechnicals.co.uk/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -1889,17 +1913,17 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "16c600b5-0e48-4ace-b9bb-5bfc39a757d6": {
-  "name": "XenFM",
-  "homepage": "https://xenfm.com/",
-  "checked": "2026-11-09",
-  "reason": "no station of that name"
- },
  "1ec70ece-e320-40f3-bc96-95f57f0ebf5a": {
   "name": "BIG BARN RADIO",
   "homepage": "https://bigbarnradio.com/",
   "checked": "2026-11-08",
   "reason": "nothing confirms it"
+ },
+ "16c600b5-0e48-4ace-b9bb-5bfc39a757d6": {
+  "name": "XenFM",
+  "homepage": "https://xenfm.com/",
+  "checked": "2026-11-09",
+  "reason": "no station of that name"
  },
  "ae773065-2d74-4610-b65b-3510716c388b": {
   "name": "Space Unicorn Radio (not https)",
@@ -2048,18 +2072,6 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "a8c1c86e-e1c0-4e86-ba15-74c258ac0af9": {
-  "name": "0nlineradio REMIX",
-  "homepage": "https://0nlineradio.com/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s309766",
-   "name": "0nlineradio REMIX",
-   "location": "Germany",
-   "logo": "https://cdn-profiles.tunein.com/s309766/images/logoq.jpg?t=637562681470000000",
-   "why": "website, only one of that name"
-  }
- },
  "1665ae4c-74dc-44f0-bd0a-7a0d0291aa8c": {
   "name": "EPIC CLASSICAL - Classical Music For Sleep",
   "homepage": "https://epic-classical.com/",
@@ -2069,6 +2081,18 @@
    "name": "EPIC CLASSICAL - Classical Music for Sleep",
    "location": "Germany",
    "logo": "https://cdn-profiles.tunein.com/s320516/images/logoq.jpg?t=637932403540000000",
+   "why": "website, only one of that name"
+  }
+ },
+ "a8c1c86e-e1c0-4e86-ba15-74c258ac0af9": {
+  "name": "0nlineradio REMIX",
+  "homepage": "https://0nlineradio.com/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s309766",
+   "name": "0nlineradio REMIX",
+   "location": "Germany",
+   "logo": "https://cdn-profiles.tunein.com/s309766/images/logoq.jpg?t=637562681470000000",
    "why": "website, only one of that name"
   }
  },
@@ -2114,12 +2138,6 @@
   "checked": "2026-11-08",
   "reason": "nothing confirms it"
  },
- "5f7cdd03-86fc-4d13-89c1-2f9a0b92fc23": {
-  "name": "CLUB",
-  "homepage": "https://www.rm.fm/club",
-  "checked": "2026-11-08",
-  "reason": "nothing confirms it"
- },
  "bc0fc480-9229-4d6a-85b8-b91f38191f43": {
   "name": "Epic Lounge - IBIZA CHILLOUT LOUNGE",
   "homepage": "https://epic-lounge.com/",
@@ -2135,6 +2153,12 @@
  "c87339e0-c556-4ed5-9ef2-4dd176cabbb0": {
   "name": "90S",
   "homepage": "https://www.rm.fm/90s",
+  "checked": "2026-11-08",
+  "reason": "nothing confirms it"
+ },
+ "5f7cdd03-86fc-4d13-89c1-2f9a0b92fc23": {
+  "name": "CLUB",
+  "homepage": "https://www.rm.fm/club",
   "checked": "2026-11-08",
   "reason": "nothing confirms it"
  },
@@ -2162,48 +2186,6 @@
    "why": "website, only one of that name"
   }
  },
- "9643c506-0601-11e8-ae97-52543be04c81": {
-  "name": "FluxFM - Techno Underground",
-  "homepage": "http://www.fluxfm.de/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s132954",
-   "name": "FluxFM",
-   "location": "Berlin, Germany",
-   "logo": "https://cdn-profiles.tunein.com/s132954/images/logoq.png?t=638733065770000000",
-   "why": "website"
-  }
- },
- "460d2683-8054-4845-9690-05962167c9c7": {
-  "name": "OLDSCHOOL HIPHOP",
-  "homepage": "https://laut.fm/oldschool-hiphop",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s310877",
-   "name": "Oldschool HipHop",
-   "location": "Germany",
-   "logo": "https://cdn-profiles.tunein.com/s310877/images/logoq.png?t=639182851990000000",
-   "why": "website, only one of that name"
-  }
- },
- "57df1d35-5943-46e6-a76c-f9ef35ea73e7": {
-  "name": "Technolovers - FUNKY HOUSE",
-  "homepage": "https://technolovers.fm/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s310358",
-   "name": "Technolovers - FUNKY HOUSE",
-   "location": "Köln (Cologne), Germany",
-   "logo": "https://cdn-profiles.tunein.com/s310358/images/logoq.jpg?t=637815398970000000",
-   "why": "website, only one of that name"
-  }
- },
- "92602eb8-2cc7-4839-a739-b9132aeed6a5": {
-  "name": "DEUTSCHRAP CHARTS",
-  "homepage": "https://www.rm.fm/deutschrap-charts",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "206d7215-9d16-11e9-a787-52543be04c81": {
   "name": "Radio Paloma - Kultschlager",
   "homepage": null,
@@ -2228,6 +2210,36 @@
    "why": "website, only one of that name"
   }
  },
+ "92602eb8-2cc7-4839-a739-b9132aeed6a5": {
+  "name": "DEUTSCHRAP CHARTS",
+  "homepage": "https://www.rm.fm/deutschrap-charts",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "9643c506-0601-11e8-ae97-52543be04c81": {
+  "name": "FluxFM - Techno Underground",
+  "homepage": "http://www.fluxfm.de/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s132954",
+   "name": "FluxFM",
+   "location": "Berlin, Germany",
+   "logo": "https://cdn-profiles.tunein.com/s132954/images/logoq.png?t=638733065770000000",
+   "why": "website"
+  }
+ },
+ "57df1d35-5943-46e6-a76c-f9ef35ea73e7": {
+  "name": "Technolovers - FUNKY HOUSE",
+  "homepage": "https://technolovers.fm/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s310358",
+   "name": "Technolovers - FUNKY HOUSE",
+   "location": "Köln (Cologne), Germany",
+   "logo": "https://cdn-profiles.tunein.com/s310358/images/logoq.jpg?t=637815398970000000",
+   "why": "website, only one of that name"
+  }
+ },
  "09998555-2654-4aa2-8a1e-1ea7a4fed978": {
   "name": "54 Funk Soul Dance (laut.fm)",
   "homepage": "https://laut.fm/54-funk-soul-dance",
@@ -2240,23 +2252,23 @@
    "why": "website"
   }
  },
- "6d83b863-e60e-4f50-9916-597f23ebf1ce": {
-  "name": "HOUSE",
-  "homepage": "https://www.rm.fm/house",
-  "checked": "2026-11-08",
-  "reason": "nothing confirms it"
- },
  "a3ac6250-7f5b-4246-a3ad-eb9721c29606": {
   "name": "BEST OF SCHLAGER",
   "homepage": "https://www.rm.fm/best-of-schlager",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "e73254fa-6601-4cef-8b62-4aec024634bb": {
-  "name": "GOLDIES",
-  "homepage": "https://www.rm.fm/goldies",
+ "460d2683-8054-4845-9690-05962167c9c7": {
+  "name": "OLDSCHOOL HIPHOP",
+  "homepage": "https://laut.fm/oldschool-hiphop",
   "checked": "2026-11-08",
-  "reason": "none in its country"
+  "match": {
+   "id": "s310877",
+   "name": "Oldschool HipHop",
+   "location": "Germany",
+   "logo": "https://cdn-profiles.tunein.com/s310877/images/logoq.png?t=639182851990000000",
+   "why": "website, only one of that name"
+  }
  },
  "9609b65b-0601-11e8-ae97-52543be04c81": {
   "name": "Laut.fm Housebomb",
@@ -2264,17 +2276,17 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "b78fd386-08ec-4246-8372-d5f97c56a8ee": {
-  "name": "ROMANTIC PIANO",
-  "homepage": "https://epic-piano.com/",
+ "6d83b863-e60e-4f50-9916-597f23ebf1ce": {
+  "name": "HOUSE",
+  "homepage": "https://www.rm.fm/house",
   "checked": "2026-11-08",
-  "reason": "no station of that name"
+  "reason": "nothing confirms it"
  },
- "77bad355-947b-11e8-a767-52543be04c81": {
-  "name": "Laut.FM Eurodance",
-  "homepage": "https://laut.fm/eurodance",
+ "e73254fa-6601-4cef-8b62-4aec024634bb": {
+  "name": "GOLDIES",
+  "homepage": "https://www.rm.fm/goldies",
   "checked": "2026-11-08",
-  "reason": "no station of that name"
+  "reason": "none in its country"
  },
  "1e8ba89b-7dcd-4d62-a20d-073739df672d": {
   "name": "Epic Lounge - CHILLOUT LOUNGE",
@@ -2288,23 +2300,11 @@
    "why": "website, only one of that name"
   }
  },
- "2121eef0-8347-4e12-a0e5-cd6476f2d803": {
-  "name": "absolute relax",
-  "homepage": null,
+ "b78fd386-08ec-4246-8372-d5f97c56a8ee": {
+  "name": "ROMANTIC PIANO",
+  "homepage": "https://epic-piano.com/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
- },
- "0beeb085-5116-4f2a-a543-cdcb837f8116": {
-  "name": "Technolovers HANDSUP",
-  "homepage": "https://technolovers.fm/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s310143",
-   "name": "Technolovers HANDSUP",
-   "location": "Germany",
-   "logo": "https://cdn-profiles.tunein.com/s310143/images/logoq.jpg?t=637739849680000000",
-   "why": "website, only one of that name"
-  }
  },
  "a4a3c3c4-d499-48e0-bec1-226868d22968": {
   "name": "COUNTRYHITS.FM",
@@ -2312,17 +2312,11 @@
   "checked": "2026-11-08",
   "reason": "none in its country"
  },
- "6b36f91e-0a61-459c-bd84-853df27c49ed": {
-  "name": "BASS",
-  "homepage": "https://www.rm.fm/bass",
+ "77bad355-947b-11e8-a767-52543be04c81": {
+  "name": "Laut.FM Eurodance",
+  "homepage": "https://laut.fm/eurodance",
   "checked": "2026-11-08",
-  "reason": "nothing confirms it"
- },
- "5378792b-2ad9-4fae-b00f-e431766771c0": {
-  "name": "TRAP",
-  "homepage": "https://www.rm.fm/",
-  "checked": "2026-11-08",
-  "reason": "nothing confirms it"
+  "reason": "no station of that name"
  },
  "61fc1add-0637-491a-8dfc-2b1afd549a2a": {
   "name": "I love Hardstyle",
@@ -2336,9 +2330,15 @@
    "why": "website, only one of that name"
   }
  },
- "96393ef5-0601-11e8-ae97-52543be04c81": {
-  "name": "Kinderlieder-123",
-  "homepage": "http://www.kinderlieder-radio.de/index.php?station=kinderlieder-123",
+ "2121eef0-8347-4e12-a0e5-cd6476f2d803": {
+  "name": "absolute relax",
+  "homepage": null,
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "5378792b-2ad9-4fae-b00f-e431766771c0": {
+  "name": "TRAP",
+  "homepage": "https://www.rm.fm/",
   "checked": "2026-11-08",
   "reason": "nothing confirms it"
  },
@@ -2354,39 +2354,29 @@
    "why": "website, only one of that name"
   }
  },
+ "6b36f91e-0a61-459c-bd84-853df27c49ed": {
+  "name": "BASS",
+  "homepage": "https://www.rm.fm/bass",
+  "checked": "2026-11-08",
+  "reason": "nothing confirms it"
+ },
+ "0beeb085-5116-4f2a-a543-cdcb837f8116": {
+  "name": "Technolovers HANDSUP",
+  "homepage": "https://technolovers.fm/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s310143",
+   "name": "Technolovers HANDSUP",
+   "location": "Germany",
+   "logo": "https://cdn-profiles.tunein.com/s310143/images/logoq.jpg?t=637739849680000000",
+   "why": "website, only one of that name"
+  }
+ },
  "18ab1514-a53b-4f44-936e-f8583a68b5aa": {
   "name": "TECHNO",
   "homepage": "https://rm.fm/techno",
   "checked": "2026-11-08",
   "reason": "nothing confirms it"
- },
- "b9fad3b3-f66e-4ede-84e5-0d4641aabb66": {
-  "name": "HAPPY HARDCORE",
-  "homepage": "https://www.rm.fm/happyhardcore",
-  "checked": "2026-11-08",
-  "reason": "nothing confirms it"
- },
- "6816e8cd-8b06-4d68-b61f-4d9f54015f95": {
-  "name": "CHOPIN",
-  "homepage": "https://epic-piano.com/",
-  "checked": "2026-11-08",
-  "reason": "none in its country"
- },
- "c1484aa5-b758-47a1-b098-69db58d6fb78": {
-  "name": "I Love Music - I Love Chillhop",
-  "homepage": "https://www.ilovemusic.de/ilovechillhop/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "aae7a2f0-b8b3-41be-95f6-4448ebd44e2e": {
-  "name": "CHARTHITS.FM",
-  "homepage": "https://www.charthits.fm/",
-  "checked": "2026-11-08",
-  "reason": "ambiguous",
-  "candidates": [
-   "s242290",
-   "s161955"
-  ]
  },
  "0901602c-18c9-4790-9d0f-04e10d1fa7f8": {
   "name": "Technolovers - UPLIFTING TRANCE",
@@ -2412,17 +2402,29 @@
    "why": "website, only one of that name"
   }
  },
- "750cbe31-150e-4cd2-8ec5-a6a8a9a7c8b2": {
-  "name": "EPIC CLASSICAL - Classical Piano",
-  "homepage": "https://epic-classical.com/",
+ "b9fad3b3-f66e-4ede-84e5-0d4641aabb66": {
+  "name": "HAPPY HARDCORE",
+  "homepage": "https://www.rm.fm/happyhardcore",
   "checked": "2026-11-08",
-  "match": {
-   "id": "s320513",
-   "name": "EPIC CLASSICAL - Classical Piano",
-   "location": "Germany",
-   "logo": "https://cdn-profiles.tunein.com/s320513/images/logoq.jpg?t=637931891670000000",
-   "why": "website, only one of that name"
-  }
+  "reason": "nothing confirms it"
+ },
+ "96393ef5-0601-11e8-ae97-52543be04c81": {
+  "name": "Kinderlieder-123",
+  "homepage": "http://www.kinderlieder-radio.de/index.php?station=kinderlieder-123",
+  "checked": "2026-11-08",
+  "reason": "nothing confirms it"
+ },
+ "6816e8cd-8b06-4d68-b61f-4d9f54015f95": {
+  "name": "CHOPIN",
+  "homepage": "https://epic-piano.com/",
+  "checked": "2026-11-08",
+  "reason": "none in its country"
+ },
+ "c1484aa5-b758-47a1-b098-69db58d6fb78": {
+  "name": "I Love Music - I Love Chillhop",
+  "homepage": "https://www.ilovemusic.de/ilovechillhop/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
  },
  "963f6d4b-0601-11e8-ae97-52543be04c81": {
   "name": "Laut.FM BluesRockCafe",
@@ -2436,15 +2438,15 @@
   "checked": "2026-11-08",
   "reason": "nothing confirms it"
  },
- "ffc0d701-f43b-4232-8be6-f7ff72add8ef": {
-  "name": "Blasmusikradio mit Bernd",
-  "homepage": "https://laut.fm/blasmusikradio_mit_bernd",
+ "750cbe31-150e-4cd2-8ec5-a6a8a9a7c8b2": {
+  "name": "EPIC CLASSICAL - Classical Piano",
+  "homepage": "https://epic-classical.com/",
   "checked": "2026-11-08",
   "match": {
-   "id": "s310845",
-   "name": "Blasmusikradio Mit Bernd",
+   "id": "s320513",
+   "name": "EPIC CLASSICAL - Classical Piano",
    "location": "Germany",
-   "logo": "https://cdn-profiles.tunein.com/s310845/images/logoq.png?t=639182852360000000",
+   "logo": "https://cdn-profiles.tunein.com/s320513/images/logoq.jpg?t=637931891670000000",
    "why": "website, only one of that name"
   }
  },
@@ -2460,11 +2462,15 @@
    "why": "website"
   }
  },
- "fa8b58ac-6503-4f55-b7ea-a70879c871c5": {
-  "name": "Hirschmilch Radio",
-  "homepage": "https://hirschmilch.de:7001/chillout.mp3",
+ "aae7a2f0-b8b3-41be-95f6-4448ebd44e2e": {
+  "name": "CHARTHITS.FM",
+  "homepage": "https://www.charthits.fm/",
   "checked": "2026-11-08",
-  "reason": "no station of that name"
+  "reason": "ambiguous",
+  "candidates": [
+   "s242290",
+   "s161955"
+  ]
  },
  "eb987d1a-ef9c-47dd-a70f-f35a34b11313": {
   "name": "Epic Lounge - PIANO & JAZZ BAR",
@@ -2475,6 +2481,18 @@
    "name": "Epic Lounge - Piano & Jazz Bar",
    "location": "Köln (Cologne), Germany",
    "logo": "https://cdn-profiles.tunein.com/s310369/images/logoq.jpg?t=637815440490000000",
+   "why": "website, only one of that name"
+  }
+ },
+ "ffc0d701-f43b-4232-8be6-f7ff72add8ef": {
+  "name": "Blasmusikradio mit Bernd",
+  "homepage": "https://laut.fm/blasmusikradio_mit_bernd",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s310845",
+   "name": "Blasmusikradio Mit Bernd",
+   "location": "Germany",
+   "logo": "https://cdn-profiles.tunein.com/s310845/images/logoq.png?t=639182852360000000",
    "why": "website, only one of that name"
   }
  },
@@ -2489,6 +2507,12 @@
    "logo": "https://cdn-profiles.tunein.com/s310150/images/logoq.jpg?t=637739860200000000",
    "why": "website, only one of that name"
   }
+ },
+ "fa8b58ac-6503-4f55-b7ea-a70879c871c5": {
+  "name": "Hirschmilch Radio",
+  "homepage": "https://hirschmilch.de:7001/chillout.mp3",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
  },
  "9645e567-0601-11e8-ae97-52543be04c81": {
   "name": "M1.FM - Schlagerparty",
@@ -2514,6 +2538,12 @@
    "why": "website, only one of that name"
   }
  },
+ "65cbf5ac-27ee-11e8-91bf-52543be04c81": {
+  "name": "i love radio - 2 dance",
+  "homepage": "https://www.iloveradio.de/",
+  "checked": "2026-11-08",
+  "reason": "nothing confirms it"
+ },
  "5da4ae63-940f-4435-9bfc-37f3dc6bbed6": {
   "name": "Relaxing Piano",
   "homepage": "https://laut.fm/relaxing-piano",
@@ -2525,12 +2555,6 @@
    "logo": "https://cdn-profiles.tunein.com/s320293/images/logoq.png?t=639227701130000000",
    "why": "website, only one of that name"
   }
- },
- "65cbf5ac-27ee-11e8-91bf-52543be04c81": {
-  "name": "i love radio - 2 dance",
-  "homepage": "https://www.iloveradio.de/",
-  "checked": "2026-11-08",
-  "reason": "nothing confirms it"
  },
  "23cbcb6f-64cb-4589-a462-9aceaeab8e52": {
   "name": "Epic Lounge - NATURE SOUNDS",
@@ -2574,18 +2598,6 @@
    "why": "website"
   }
  },
- "11bb3621-4e62-4143-a275-2303e1ae5ce6": {
-  "name": "Technolovers - AFRO HOUSE",
-  "homepage": "https://technolovers.fm/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s310360",
-   "name": "Technolovers - AFRO HOUSE",
-   "location": "Köln (Cologne), Germany",
-   "logo": "https://cdn-profiles.tunein.com/s310360/images/logoq.jpg?t=637815406980000000",
-   "why": "website, only one of that name"
-  }
- },
  "d3639208-37c3-418e-b71b-ffbd0ec512c1": {
   "name": "EPIC CLASSICAL - Classical Coffee Bar",
   "homepage": "https://epic-classical.com/",
@@ -2603,6 +2615,18 @@
   "homepage": "http://eurodance.ga/",
   "checked": "2026-11-08",
   "reason": "nothing confirms it"
+ },
+ "96501ba8-0601-11e8-ae97-52543be04c81": {
+  "name": "FluxFM - 70s – Der 70er Channel",
+  "homepage": "http://www.fluxfm.de/",
+  "checked": "2026-12-06",
+  "match": {
+   "id": "s132954",
+   "name": "FluxFM",
+   "location": "Berlin, Germany",
+   "logo": "https://cdn-profiles.tunein.com/s132954/images/logoq.png?t=638733065770000000",
+   "why": "website"
+  }
  },
  "9fbd9687-3ed2-40b1-ab56-fdd078b1fbee": {
   "name": "Dance Wave Radio",
@@ -2628,6 +2652,18 @@
   "checked": "2026-11-08",
   "reason": "nothing confirms it"
  },
+ "11bb3621-4e62-4143-a275-2303e1ae5ce6": {
+  "name": "Technolovers - AFRO HOUSE",
+  "homepage": "https://technolovers.fm/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s310360",
+   "name": "Technolovers - AFRO HOUSE",
+   "location": "Köln (Cologne), Germany",
+   "logo": "https://cdn-profiles.tunein.com/s310360/images/logoq.jpg?t=637815406980000000",
+   "why": "website, only one of that name"
+  }
+ },
  "e26602e7-e8e5-4910-8d05-3b760cd9b52c": {
   "name": "EPIC CLASSICAL - Classical Guitar",
   "homepage": "https://epic-classical.com/",
@@ -2638,18 +2674,6 @@
    "location": "Germany",
    "logo": "https://cdn-profiles.tunein.com/s320514/images/logoq.jpg?t=637931893060000000",
    "why": "website, only one of that name"
-  }
- },
- "96501ba8-0601-11e8-ae97-52543be04c81": {
-  "name": "FluxFM - 70s – Der 70er Channel",
-  "homepage": "http://www.fluxfm.de/",
-  "checked": "2026-12-06",
-  "match": {
-   "id": "s132954",
-   "name": "FluxFM",
-   "location": "Berlin, Germany",
-   "logo": "https://cdn-profiles.tunein.com/s132954/images/logoq.png?t=638733065770000000",
-   "why": "website"
   }
  },
  "4eb958f1-203c-11e8-a334-52543be04c81": {
@@ -2682,16 +2706,16 @@
   "checked": "2026-11-08",
   "reason": "nothing confirms it"
  },
- "82322c46-f07f-482b-8cac-342acc72180a": {
-  "name": "EPIC CLASSICAL - Classical Christmas",
-  "homepage": "https://epic-classical.com/",
+ "964fd327-0601-11e8-ae97-52543be04c81": {
+  "name": "FluxFM - Kinder",
+  "homepage": "https://www.fluxfm.de/",
   "checked": "2026-11-08",
   "match": {
-   "id": "s320521",
-   "name": "EPIC CLASSICAL - Classical Christmas",
-   "location": "Germany",
-   "logo": "https://cdn-profiles.tunein.com/s320521/images/logoq.jpg?t=637932442100000000",
-   "why": "website, only one of that name"
+   "id": "s132954",
+   "name": "FluxFM",
+   "location": "Berlin, Germany",
+   "logo": "https://cdn-profiles.tunein.com/s132954/images/logoq.png?t=638733065770000000",
+   "why": "website"
   }
  },
  "5051b789-0ef0-11ea-a87e-52543be04c81": {
@@ -2718,17 +2742,23 @@
    "why": "website, only one of that name"
   }
  },
- "964fd327-0601-11e8-ae97-52543be04c81": {
-  "name": "FluxFM - Kinder",
-  "homepage": "https://www.fluxfm.de/",
+ "82322c46-f07f-482b-8cac-342acc72180a": {
+  "name": "EPIC CLASSICAL - Classical Christmas",
+  "homepage": "https://epic-classical.com/",
   "checked": "2026-11-08",
   "match": {
-   "id": "s132954",
-   "name": "FluxFM",
-   "location": "Berlin, Germany",
-   "logo": "https://cdn-profiles.tunein.com/s132954/images/logoq.png?t=638733065770000000",
-   "why": "website"
+   "id": "s320521",
+   "name": "EPIC CLASSICAL - Classical Christmas",
+   "location": "Germany",
+   "logo": "https://cdn-profiles.tunein.com/s320521/images/logoq.jpg?t=637932442100000000",
+   "why": "website, only one of that name"
   }
+ },
+ "961cc006-0601-11e8-ae97-52543be04c81": {
+  "name": "Laut.FM Teddyboys 1983",
+  "homepage": "http://laut.fm/radio-teddyboys-1983",
+  "checked": "2026-11-09",
+  "reason": "no station of that name"
  },
  "d63e7625-44e3-47f7-ab44-f8b15c3ee6bf": {
   "name": "Epic Lounge - CHRISTMAS LOUNGE",
@@ -2742,29 +2772,11 @@
    "why": "website, only one of that name"
   }
  },
- "961cc006-0601-11e8-ae97-52543be04c81": {
-  "name": "Laut.FM Teddyboys 1983",
-  "homepage": "http://laut.fm/radio-teddyboys-1983",
-  "checked": "2026-11-09",
-  "reason": "no station of that name"
- },
  "9610290c-0601-11e8-ae97-52543be04c81": {
   "name": "Tannenbaumradio",
   "homepage": "http://laut.fm/tannenbaumradio",
   "checked": "2026-11-08",
   "reason": "no station of that name"
- },
- "9645b08c-0601-11e8-ae97-52543be04c81": {
-  "name": "FluxFM - Kool Kids",
-  "homepage": "https://www.fluxfm.de/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s132954",
-   "name": "FluxFM",
-   "location": "Berlin, Germany",
-   "logo": "https://cdn-profiles.tunein.com/s132954/images/logoq.png?t=638733065770000000",
-   "why": "website"
-  }
  },
  "47f68050-851a-46a8-a9b7-0726389ee1c3": {
   "name": "Southern Rock Radio",
@@ -2922,11 +2934,29 @@
    "why": "only one of that name"
   }
  },
+ "7bd23fe4-3173-4cd5-a548-fe0be1495342": {
+  "name": "Willy Class X",
+  "homepage": "https://www.willy.radio/",
+  "checked": "2026-12-11",
+  "match": {
+   "id": "s322560",
+   "name": "Willy Class X",
+   "location": "België, Belgium",
+   "logo": "https://cdn-profiles.tunein.com/s322560/images/logoq.jpg?t=638060065740000000",
+   "why": "website, only one of that name"
+  }
+ },
  "964b5b88-0601-11e8-ae97-52543be04c81": {
   "name": "RTBF Pure FM",
   "homepage": "http://www.rtbf.be/purefm/",
   "checked": "2026-11-09",
   "reason": "no station of that name"
+ },
+ "109338aa-a5fb-4c1b-a0cc-78961a55324c": {
+  "name": "joe easy",
+  "homepage": "https://streams.radio.dpgmedia.cloud/redirect/joe_easy/aac",
+  "checked": "2026-12-11",
+  "reason": "nothing confirms it"
  },
  "0fe4a08f-cab6-4925-b561-f8a3cb5b8ec2": {
   "name": "Joe - All the way",
@@ -2945,6 +2975,12 @@
   "homepage": "http://www.radiocampus.be/",
   "checked": "2026-11-08",
   "reason": "none in its country"
+ },
+ "a1ec55ee-e8fe-416c-9ee3-dc174bb4d186": {
+  "name": "Q Music België",
+  "homepage": "https://www.s-music.be/",
+  "checked": "2026-12-11",
+  "reason": "nothing confirms it"
  },
  "9611b11b-0601-11e8-ae97-52543be04c81": {
   "name": "Warm FM 104.2",
@@ -2976,27 +3012,39 @@
   "checked": "2026-11-08",
   "reason": "nothing confirms it"
  },
+ "5f1da2ec-e53e-45e3-9df4-54622bb90537": {
+  "name": "Qmusic Q-Allstars",
+  "homepage": "https://qmusic.be/",
+  "checked": "2026-12-11",
+  "reason": "no station of that name"
+ },
+ "8e34646d-479e-451c-9bee-c3bb3cffad4f": {
+  "name": "Joe - Top 2000",
+  "homepage": "https://streams.radio.dpgmedia.cloud/redirect/top2000/mp3",
+  "checked": "2026-12-11",
+  "reason": "nothing confirms it"
+ },
+ "053cc818-fc17-41cd-9447-c3f38264dd91": {
+  "name": "Willy Classix",
+  "homepage": "https://www.willy.radio/",
+  "checked": "2026-12-11",
+  "reason": "no station of that name"
+ },
  "961bed99-0601-11e8-ae97-52543be04c81": {
   "name": "Trendy FM",
   "homepage": "http://trendyfm.be/",
   "checked": "2026-11-08",
   "reason": "none in its country"
  },
- "9614255f-0601-11e8-ae97-52543be04c81": {
-  "name": "RCF Sud Belgique",
-  "homepage": "https://rcf.fr/",
-  "checked": "2026-11-08",
-  "reason": "nothing confirms it"
- },
- "9642a430-0601-11e8-ae97-52543be04c81": {
-  "name": "RBL",
-  "homepage": "https://www.static.rtbf.be/radio/lapremiere/m3u/lapremiere-mp3.m3u",
-  "checked": "2026-11-09",
-  "reason": "no station of that name"
- },
  "963938ad-0601-11e8-ae97-52543be04c81": {
   "name": "VBRO Evergreen",
   "homepage": "http://www.vbro.be/",
+  "checked": "2026-11-08",
+  "reason": "nothing confirms it"
+ },
+ "9614255f-0601-11e8-ae97-52543be04c81": {
+  "name": "RCF Sud Belgique",
+  "homepage": "https://rcf.fr/",
   "checked": "2026-11-08",
   "reason": "nothing confirms it"
  },
@@ -3012,6 +3060,12 @@
    "why": "website, only one of that name"
   }
  },
+ "9642a430-0601-11e8-ae97-52543be04c81": {
+  "name": "RBL",
+  "homepage": "https://www.static.rtbf.be/radio/lapremiere/m3u/lapremiere-mp3.m3u",
+  "checked": "2026-11-09",
+  "reason": "no station of that name"
+ },
  "961beb22-0601-11e8-ae97-52543be04c81": {
   "name": "VBRO Radio",
   "homepage": "http://www.vbro.be/",
@@ -3024,16 +3078,10 @@
    "why": "website"
   }
  },
- "2ab1c5b0-682a-4616-a6eb-47dfc843deb4": {
-  "name": "Radio Stars 98.5 FM & DAB+ (Belgium)",
-  "homepage": "http://radiostars.be/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "e4e6d3f8-0fd1-47f8-8a9e-eb819d481a53": {
-  "name": "10584",
-  "homepage": "http://s1.voscast.com:10584/stream",
-  "checked": "2026-11-08",
+ "df6ff128-2c5f-4052-8398-3ca77b0dc6e4": {
+  "name": "JOE Christmas",
+  "homepage": "https://joe.be/luister/joe_christmas",
+  "checked": "2026-12-11",
   "reason": "no station of that name"
  },
  "a9db6569-d9cd-49f9-804f-37e3f7e2e96e": {
@@ -3048,10 +3096,40 @@
    "why": "website"
   }
  },
- "155399c7-4866-11ea-a860-52543be04c81": {
-  "name": "ClubFM Oost-Vlaanderen",
-  "homepage": "http://www.clubfm.be/",
+ "2ab1c5b0-682a-4616-a6eb-47dfc843deb4": {
+  "name": "Radio Stars 98.5 FM & DAB+ (Belgium)",
+  "homepage": "http://radiostars.be/",
   "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "1a6b6947-09e1-4f18-8494-214589bcd681": {
+  "name": "Joe Lage Landen",
+  "homepage": "https://joe.be/luister/joe_lage_landen",
+  "checked": "2026-12-11",
+  "match": {
+   "id": "s308765",
+   "name": "JOE Lage Landen",
+   "location": "Belgium",
+   "logo": "https://cdn-profiles.tunein.com/s308765/images/logoq.jpg?t=638350447610000000",
+   "why": "website, only one of that name"
+  }
+ },
+ "e4e6d3f8-0fd1-47f8-8a9e-eb819d481a53": {
+  "name": "10584",
+  "homepage": "http://s1.voscast.com:10584/stream",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "57238c01-c13f-43d7-b262-e5d1634f5a08": {
+  "name": "Radio Campus BXL 92.1 [AAC+]",
+  "homepage": "https://www.radiocampus.be/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "53317636-6b4d-4a76-91e1-d983022aba18": {
+  "name": "Qmusic Maximum Hits",
+  "homepage": "https://qmusic.be/",
+  "checked": "2026-12-11",
   "reason": "no station of that name"
  },
  "1b419985-f885-47da-ab96-54a4d136af74": {
@@ -3060,9 +3138,9 @@
   "checked": "2026-11-08",
   "reason": "none in its country"
  },
- "57238c01-c13f-43d7-b262-e5d1634f5a08": {
-  "name": "Radio Campus BXL 92.1 [AAC+]",
-  "homepage": "https://www.radiocampus.be/",
+ "155399c7-4866-11ea-a860-52543be04c81": {
+  "name": "ClubFM Oost-Vlaanderen",
+  "homepage": "http://www.clubfm.be/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -3071,6 +3149,18 @@
   "homepage": "https://www.versuzradio.com/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
+ },
+ "283ff0b4-6fcf-4178-be8c-bded51c0a374": {
+  "name": "Noordzee Gold",
+  "homepage": "https://www.radionoordzee105.be/gold/",
+  "checked": "2026-12-11",
+  "match": {
+   "id": "s366243",
+   "name": "Noordzee Gold",
+   "location": "Bruges, Belgium",
+   "logo": "https://cdn-profiles.tunein.com/s366243/images/logoq.png?t=639325144630000000",
+   "why": "website, only one of that name"
+  }
  },
  "b47dab6a-792b-4fe2-9eda-df3b46e76fbb": {
   "name": "Radio Land Van Waas (Stream)",
@@ -3090,18 +3180,6 @@
   "checked": "2026-11-08",
   "reason": "none in its country"
  },
- "6a649620-6076-4ac7-820b-316ba0b3099c": {
-  "name": "FM Goud Limburg",
-  "homepage": "https://www.fmgoud.be/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s265629",
-   "name": "FM Goud Limburg",
-   "location": "Belgium",
-   "logo": "https://cdn-profiles.tunein.com/s265629/images/logoq.png?t=638878725980000000",
-   "why": "website, only one of that name"
-  }
- },
  "353c442c-dde5-43ab-883b-99b86e29f478": {
   "name": "KOMILFOO FM",
   "homepage": "https://www.komilfoo.be/",
@@ -3111,6 +3189,36 @@
    "name": "Komilfoo FM",
    "location": "Aarschot, Belgium",
    "logo": "https://cdn-profiles.tunein.com/s69299/images/logoq.jpg?t=638974622720000000",
+   "why": "website, only one of that name"
+  }
+ },
+ "dd9fbcab-d09e-4463-ae02-b06a86b76721": {
+  "name": "Radio Noordzee (192k)",
+  "homepage": "https://www.radionoordzee105.be/",
+  "checked": "2026-12-11",
+  "match": {
+   "id": "s265672",
+   "name": "Noordzee",
+   "location": "Oostende, Belgium",
+   "logo": "https://cdn-profiles.tunein.com/s265672/images/logoq.png?t=638427387200000000",
+   "why": "website"
+  }
+ },
+ "6d32244c-98a0-4d3b-9c58-66879a449343": {
+  "name": "Radio 100%",
+  "homepage": "http://radiostudio.be/",
+  "checked": "2026-11-08",
+  "reason": "none in its country"
+ },
+ "6a649620-6076-4ac7-820b-316ba0b3099c": {
+  "name": "FM Goud Limburg",
+  "homepage": "https://www.fmgoud.be/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s265629",
+   "name": "FM Goud Limburg",
+   "location": "Belgium",
+   "logo": "https://cdn-profiles.tunein.com/s265629/images/logoq.png?t=638878725980000000",
    "why": "website, only one of that name"
   }
  },
@@ -3126,12 +3234,6 @@
    "why": "website, only one of that name"
   }
  },
- "6d32244c-98a0-4d3b-9c58-66879a449343": {
-  "name": "Radio 100%",
-  "homepage": "http://radiostudio.be/",
-  "checked": "2026-11-08",
-  "reason": "none in its country"
- },
  "dcb804be-87a4-41c0-8212-0e265dbeb799": {
   "name": "Elisa FM, Brugge, be",
   "homepage": "https://stream.vbro.be/",
@@ -3144,6 +3246,12 @@
   "checked": "2026-12-10",
   "reason": "none in its country"
  },
+ "01c848bc-d6a3-41b9-9683-57b0e471c340": {
+  "name": "Radio Noordzee Info",
+  "homepage": "https://www.radionoordzee105.be/info/",
+  "checked": "2026-12-11",
+  "reason": "no station of that name"
+ },
  "cb1ad38f-fde2-492f-b0d7-329df93cb72a": {
   "name": "FM Goud Maasland",
   "homepage": "https://www.fmgoud.be/",
@@ -3155,6 +3263,12 @@
    "logo": "https://cdn-profiles.tunein.com/s347544/images/logoq.png?t=638938253250000000",
    "why": "only one of that name"
   }
+ },
+ "6b2d6960-c77c-41ac-9ea7-6ff236ee9bf8": {
+  "name": "Qmusic Foute Radio",
+  "homepage": "https://qmusic.be/",
+  "checked": "2026-12-11",
+  "reason": "no station of that name"
  },
  "c2b63fae-f6ab-459d-8339-6bbea2c1d6b3": {
   "name": "BX1",
@@ -3185,6 +3299,18 @@
   "homepage": "http://bodr.ddns.net/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
+ },
+ "cdf1baaf-ed22-41c5-8c9e-90b4133fda8f": {
+  "name": "Joe 80s & 90s",
+  "homepage": "https://joe.be/luister/joe_80s_90s",
+  "checked": "2026-12-11",
+  "match": {
+   "id": "s308764",
+   "name": "JOE 80s & 90s",
+   "location": "Belgium",
+   "logo": "https://cdn-profiles.tunein.com/s308764/images/logoq.jpg?t=638350446900000000",
+   "why": "website, only one of that name"
+  }
  },
  "ef1c8706-bb25-4087-90f0-63b05a2bd8d0": {
   "name": "RTBF - Musiq3 Baroque",
@@ -3277,12 +3403,6 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "aa98e5e6-63d3-4469-a0f7-e2868efd96a0": {
-  "name": "Skuizz Hits 90s-00s",
-  "homepage": "https://skuizz.com/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "962abb2d-0601-11e8-ae97-52543be04c81": {
   "name": "Radio Chablais",
   "homepage": "https://www.radiochablais.ch/",
@@ -3294,6 +3414,12 @@
    "logo": "https://cdn-radiotime-logos.tunein.com/s15514q.png",
    "why": "website, only one of that name"
   }
+ },
+ "aa98e5e6-63d3-4469-a0f7-e2868efd96a0": {
+  "name": "Skuizz Hits 90s-00s",
+  "homepage": "https://skuizz.com/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
  },
  "ee47b64d-ebaf-4d26-90e6-e9cd25f32958": {
   "name": "One FM 2000s",
@@ -3379,6 +3505,12 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
+ "9643ae9a-0601-11e8-ae97-52543be04c81": {
+  "name": "my105 - Rock",
+  "homepage": "http://www.my105.ch/rock",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
  "9643af6e-0601-11e8-ae97-52543be04c81": {
   "name": "my105 - Party",
   "homepage": "http://www.my105.ch/party",
@@ -3388,24 +3520,6 @@
  "96205a50-0601-11e8-ae97-52543be04c81": {
   "name": "Arc Musique",
   "homepage": "http://arcmusique.ch/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "9643ae9a-0601-11e8-ae97-52543be04c81": {
-  "name": "my105 - Rock",
-  "homepage": "http://www.my105.ch/rock",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "1eaa7a2e-8fbe-4936-b71c-18190cfb25e8": {
-  "name": "Bachata Nation Radio",
-  "homepage": "https://stream.zeno.fm/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "9643b752-0601-11e8-ae97-52543be04c81": {
-  "name": "my105 - Fresh",
-  "homepage": "http://www.my105.ch/fresh",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -3421,24 +3535,35 @@
   "checked": "2026-11-08",
   "reason": "nothing confirms it"
  },
+ "1eaa7a2e-8fbe-4936-b71c-18190cfb25e8": {
+  "name": "Bachata Nation Radio",
+  "homepage": "https://stream.zeno.fm/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "9643b752-0601-11e8-ae97-52543be04c81": {
+  "name": "my105 - Fresh",
+  "homepage": "http://www.my105.ch/fresh",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
  "96410bfe-0601-11e8-ae97-52543be04c81": {
   "name": "my105 - Love",
   "homepage": "http://www.my105.ch/love",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "4992d90f-2bed-445d-abc6-6065e7faa38e": {
-  "name": "Radio-Drachenblut",
-  "homepage": "https://radio-drachenblut.ch/",
+ "9d570191-0359-4398-af57-bc8d3e37b417": {
+  "name": "Country Radio Switzerland",
+  "homepage": null,
   "checked": "2026-11-08",
   "match": {
-   "id": "s263911",
-   "name": "Radio Drachenblut",
+   "id": "s99894",
+   "name": "Country Radio Switzerland",
    "location": "Switzerland",
-   "logo": "https://cdn-radiotime-logos.tunein.com/s263911q.png",
-   "why": "website, only one of that name"
-  },
-  "reason": "unusable logo"
+   "logo": "https://cdn-radiotime-logos.tunein.com/s99894q.png",
+   "why": "only one of that name"
+  }
  },
  "96092402-0601-11e8-ae97-52543be04c81": {
   "name": "Global FM",
@@ -3453,17 +3578,11 @@
   },
   "reason": "another station's logo"
  },
- "9d570191-0359-4398-af57-bc8d3e37b417": {
-  "name": "Country Radio Switzerland",
-  "homepage": null,
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s99894",
-   "name": "Country Radio Switzerland",
-   "location": "Switzerland",
-   "logo": "https://cdn-radiotime-logos.tunein.com/s99894q.png",
-   "why": "only one of that name"
-  }
+ "2ab0f7aa-6360-4449-9a6d-2d93a9d51213": {
+  "name": "Music Radio Zen",
+  "homepage": "https://musicradio.ai/",
+  "checked": "2026-12-11",
+  "reason": "none in its country"
  },
  "c71cac32-f4dd-4b0c-bbc4-1a11d0891066": {
   "name": "Jazz Black Music",
@@ -3471,11 +3590,30 @@
   "checked": "2026-11-08",
   "reason": "none in its country"
  },
- "6b7e2c05-77ba-4258-ae10-7f258344327c": {
-  "name": "Jazz Radio Lounge",
-  "homepage": null,
+ "4992d90f-2bed-445d-abc6-6065e7faa38e": {
+  "name": "Radio-Drachenblut",
+  "homepage": "https://radio-drachenblut.ch/",
   "checked": "2026-11-08",
-  "reason": "none in its country"
+  "match": {
+   "id": "s263911",
+   "name": "Radio Drachenblut",
+   "location": "Switzerland",
+   "logo": "https://cdn-radiotime-logos.tunein.com/s263911q.png",
+   "why": "website, only one of that name"
+  },
+  "reason": "unusable logo"
+ },
+ "3684bcbb-8af6-4755-9db8-0e240824f0fa": {
+  "name": "Kiss Collector Radio",
+  "homepage": "https://kisscollector.ch/",
+  "checked": "2026-11-09",
+  "match": {
+   "id": "s335653",
+   "name": "KISS COLLECTOR",
+   "location": "Switzerland",
+   "logo": "https://cdn-profiles.tunein.com/s335653/images/logoq.png?t=638672623680000000",
+   "why": "website"
+  }
  },
  "989e9111-51fb-48ea-985b-1d5110dacde1": {
   "name": "my105 X-MAS",
@@ -3489,17 +3627,11 @@
    "why": "website, only one of that name"
   }
  },
- "3684bcbb-8af6-4755-9db8-0e240824f0fa": {
-  "name": "Kiss Collector Radio",
-  "homepage": "https://kisscollector.ch/",
-  "checked": "2026-11-09",
-  "match": {
-   "id": "s335653",
-   "name": "KISS COLLECTOR",
-   "location": "Switzerland",
-   "logo": "https://cdn-profiles.tunein.com/s335653/images/logoq.png?t=638672623680000000",
-   "why": "website"
-  }
+ "6b7e2c05-77ba-4258-ae10-7f258344327c": {
+  "name": "Jazz Radio Lounge",
+  "homepage": null,
+  "checked": "2026-11-08",
+  "reason": "none in its country"
  },
  "96662b01-e8af-48d3-af9a-117807219992": {
   "name": "publicdomainproject classic",
@@ -3830,12 +3962,6 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "76b52e19-fe98-4a68-a6fe-a6e82cf866fd": {
-  "name": "CBC Radio 1 Toronto 99.1 FM",
-  "homepage": "https://www.cbc.ca/news/canada/toronto",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "410f7868-8184-436e-b189-bb6d9cd686ba": {
   "name": "70 80 90 ITALIA D'AUTORE",
   "homepage": "https://radiosuitenetwork.torontocast.stream/70-80-90-italia-dautore/",
@@ -3847,6 +3973,12 @@
    "logo": "https://cdn-profiles.tunein.com/s336535/images/logoq.jpg?t=638701827770000000",
    "why": "website, only one of that name"
   }
+ },
+ "76b52e19-fe98-4a68-a6fe-a6e82cf866fd": {
+  "name": "CBC Radio 1 Toronto 99.1 FM",
+  "homepage": "https://www.cbc.ca/news/canada/toronto",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
  },
  "336f18d8-6a0d-4422-9e70-785648d6c61f": {
   "name": "101.9 ROCK",
@@ -3908,10 +4040,28 @@
    "why": "website, only one of that name"
   }
  },
+ "e3cebe3a-feaf-4f15-955f-3efbf9b8e6e0": {
+  "name": "CBC Music Pacific (Vancouver) MP3 Stream",
+  "homepage": "https://www.cbc.ca/music",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "0d4100e1-9adc-45f5-bcbc-dc31f75b2a0e": {
+  "name": "J-Club Powerplay HipHop",
+  "homepage": "https://asiadreamradio.torontocast.stream/stations/en/index.html",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
  "b12289e2-faae-468c-8dc6-447167977e5f": {
   "name": "Calm Radio-Opera",
   "homepage": null,
   "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "96227ea9-0601-11e8-ae97-52543be04c81": {
+  "name": "CIRK 97.3 \"K-97\" Edmonton, AB",
+  "homepage": "http://www.k97.fm/",
+  "checked": "2026-12-07",
   "reason": "no station of that name"
  },
  "56acc4b0-63de-4b70-bdbe-24f8e1acaad8": {
@@ -3925,24 +4075,6 @@
    "logo": "https://cdn-radiotime-logos.tunein.com/s110768q.png",
    "why": "website, only one of that name"
   }
- },
- "e3cebe3a-feaf-4f15-955f-3efbf9b8e6e0": {
-  "name": "CBC Music Pacific (Vancouver) MP3 Stream",
-  "homepage": "https://www.cbc.ca/music",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "0d4100e1-9adc-45f5-bcbc-dc31f75b2a0e": {
-  "name": "J-Club Powerplay HipHop",
-  "homepage": "https://asiadreamradio.torontocast.stream/stations/en/index.html",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "96227ea9-0601-11e8-ae97-52543be04c81": {
-  "name": "CIRK 97.3 \"K-97\" Edmonton, AB",
-  "homepage": "http://www.k97.fm/",
-  "checked": "2026-12-07",
-  "reason": "no station of that name"
  },
  "1d86737b-bf6f-41f2-bd52-cd29d4a73688": {
   "name": "CBC Music Mountain (Calgary, CBR-FM, 102.1 FM, formerly CBC Radio 2)",
@@ -3974,17 +4106,17 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "cdc278a0-eeea-4188-9987-ea03e0499652": {
-  "name": "JAZU - Japanese Jazz",
-  "homepage": "https://zeno.fm/radio/jazu-japanese-jazz/",
-  "checked": "2026-11-08",
-  "reason": "nothing confirms it"
- },
  "7bd49802-0b1f-48cd-8f9b-d98a4d627c0b": {
   "name": "CBC Music Pacific",
   "homepage": null,
   "checked": "2026-11-08",
   "reason": "no station of that name"
+ },
+ "cdc278a0-eeea-4188-9987-ea03e0499652": {
+  "name": "JAZU - Japanese Jazz",
+  "homepage": "https://zeno.fm/radio/jazu-japanese-jazz/",
+  "checked": "2026-11-08",
+  "reason": "nothing confirms it"
  },
  "e03db9c8-dc8f-4334-97c1-56e94a4abaae": {
   "name": "CBC North - Iqaluit, NU",
@@ -4058,12 +4190,6 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "8e2ef7ec-93f4-4b84-a557-14e23899dd83": {
-  "name": "Radio Kalighat fm",
-  "homepage": "https://stream-166.zeno.fm/60ef4p33vxquv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2MGVmNHAzM3Z4cXV2IiwiaG9zdCI6InN0cmVhbS0xNjYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjNINXZicmozVFY2Uy1iTU5oS3h4anciLCJpYXQiOjE",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "a58a839f-d85a-4958-933a-a89853c4c4ff": {
   "name": "106.1 CHEZ",
   "homepage": "https://www.1061chez.ca/",
@@ -4088,6 +4214,24 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
+ "c10e86ae-c8e6-43e9-9737-73c0a629d375": {
+  "name": "Ancient FM",
+  "homepage": "https://mediaserv73.live-streams.nl:18058/stream",
+  "checked": "2026-11-28",
+  "reason": "nothing confirms it"
+ },
+ "bac58ab2-5b4f-46da-a935-c49c32f1dc78": {
+  "name": "Masalabeats Toronto",
+  "homepage": "http://usa10.fastcast4u.com:7070/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "8e2ef7ec-93f4-4b84-a557-14e23899dd83": {
+  "name": "Radio Kalighat fm",
+  "homepage": "https://stream-166.zeno.fm/60ef4p33vxquv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2MGVmNHAzM3Z4cXV2IiwiaG9zdCI6InN0cmVhbS0xNjYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjNINXZicmozVFY2Uy1iTU5oS3h4anciLCJpYXQiOjE",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
  "664f49f2-d6fe-405d-a063-a1dbe2718c25": {
   "name": "Taal Radio",
   "homepage": "http://radio.punjabrocks.com:9998/taal",
@@ -4099,31 +4243,6 @@
    "logo": "https://cdn-profiles.tunein.com/s355974/images/logoq.jpg?t=639131547330000000",
    "why": "only one of that name"
   }
- },
- "e906b683-06cf-42bd-b765-55d950af29c0": {
-  "name": "Techno.FM (CA) 192k MP3",
-  "homepage": "https://techno.fm/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s111622",
-   "name": "Techno.FM",
-   "location": "Montreal, Canada",
-   "logo": "https://cdn-radiotime-logos.tunein.com/s111620q.png",
-   "why": "website"
-  },
-  "reason": "another station's logo"
- },
- "bac58ab2-5b4f-46da-a935-c49c32f1dc78": {
-  "name": "Masalabeats Toronto",
-  "homepage": "http://usa10.fastcast4u.com:7070/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "c10e86ae-c8e6-43e9-9737-73c0a629d375": {
-  "name": "Ancient FM",
-  "homepage": "https://mediaserv73.live-streams.nl:18058/stream",
-  "checked": "2026-11-28",
-  "reason": "nothing confirms it"
  },
  "9612c585-0601-11e8-ae97-52543be04c81": {
   "name": "CFXE 94.3 \"Real Country West\" Edson, AB",
@@ -4142,6 +4261,19 @@
   "homepage": "http://www.trentu.ca/org/trentradio/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
+ },
+ "e906b683-06cf-42bd-b765-55d950af29c0": {
+  "name": "Techno.FM (CA) 192k MP3",
+  "homepage": "https://techno.fm/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s111622",
+   "name": "Techno.FM",
+   "location": "Montreal, Canada",
+   "logo": "https://cdn-radiotime-logos.tunein.com/s111620q.png",
+   "why": "website"
+  },
+  "reason": "another station's logo"
  },
  "9640b168-0601-11e8-ae97-52543be04c81": {
   "name": "iLive Radio.com - Toronto, ON",
@@ -4299,17 +4431,17 @@
   "checked": "2026-11-28",
   "reason": "no station of that name"
  },
- "baeda35f-8e9b-44d3-8b18-2345d599a26c": {
-  "name": "J-Pop Powerplay Kawaii (http)",
-  "homepage": "https://asiadreamradio.torontocast.stream/stations/en/index.html#",
-  "checked": "2026-12-10",
-  "reason": "nothing confirms it"
- },
  "e803af9c-d42a-496d-b26b-c0669cf70321": {
   "name": "CBC Radio 1 Halifax",
   "homepage": "https://www.cbc.ca/news/canada/nova-scotia",
   "checked": "2026-12-10",
   "reason": "no station of that name"
+ },
+ "baeda35f-8e9b-44d3-8b18-2345d599a26c": {
+  "name": "J-Pop Powerplay Kawaii (http)",
+  "homepage": "https://asiadreamradio.torontocast.stream/stations/en/index.html#",
+  "checked": "2026-12-10",
+  "reason": "nothing confirms it"
  },
  "a1dacd30-2ce2-4c61-86dd-91e4978b9673": {
   "name": "CJXL 96.1 \"XL 96\" Moncton, NB",
@@ -4341,27 +4473,27 @@
    "why": "only one of that name"
   }
  },
- "73e2ad07-cd68-11e9-8502-52543be04c81": {
-  "name": "1 Slow-Radio - laut.fm",
-  "homepage": "https://laut.fm/1_slowradio",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "03fa5087-3dfd-410e-8930-6969afedb509": {
   "name": "Europa FM Guipuzcoa",
   "homepage": "https://stream.zeno.fm/se76qau1hc9uv",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "c4574cc8-ae16-44cb-b3ac-4d4f9d79975d": {
-  "name": "C. DIAL Baladas",
-  "homepage": null,
+ "73e2ad07-cd68-11e9-8502-52543be04c81": {
+  "name": "1 Slow-Radio - laut.fm",
+  "homepage": "https://laut.fm/1_slowradio",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
  "09149337-5dea-4c9d-af18-145febeaf94a": {
   "name": "Mix80Radio",
   "homepage": "https://www.tunerplay.live/mix80radio",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "c4574cc8-ae16-44cb-b3ac-4d4f9d79975d": {
+  "name": "C. DIAL Baladas",
+  "homepage": null,
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -4419,12 +4551,6 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "29de6c98-0a96-4196-8b7f-1aeb32cbb6ca": {
-  "name": "#1 Splash Spa",
-  "homepage": "https://www.splashradio.eu/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "128b288d-94ec-4db9-b901-75deca97033c": {
   "name": "Multicanal Radio",
   "homepage": "https://multicanalradio.com/",
@@ -4443,15 +4569,21 @@
    "why": "website, only one of that name"
   }
  },
- "0898509e-f8da-43c6-878e-dad73a6336a7": {
-  "name": "Ibiza SoniCalm",
-  "homepage": "https://ibizasonica.com/",
+ "29de6c98-0a96-4196-8b7f-1aeb32cbb6ca": {
+  "name": "#1 Splash Spa",
+  "homepage": "https://www.splashradio.eu/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
  "7ab80435-0cf6-4fd6-8165-2f34e5dacf15": {
   "name": "Jazz Crusader",
   "homepage": "https://laut.fm/jazzcrusader",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "0898509e-f8da-43c6-878e-dad73a6336a7": {
+  "name": "Ibiza SoniCalm",
+  "homepage": "https://ibizasonica.com/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -4497,6 +4629,12 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
+ "6294627d-ef77-4b6a-a589-b24234f30f65": {
+  "name": "Radio 5 Alicante",
+  "homepage": "https://www.rtve.es/radioplayer/emisoras/rne5_alicante/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
  "d488cc3e-e4f5-42d1-a54e-277c6e78fbfb": {
   "name": "SER Gijón",
   "homepage": null,
@@ -4508,24 +4646,6 @@
    "logo": "https://cdn-profiles.tunein.com/s162469/images/logoq.png?t=638119088010000000",
    "why": "only one of that name"
   }
- },
- "6294627d-ef77-4b6a-a589-b24234f30f65": {
-  "name": "Radio 5 Alicante",
-  "homepage": "https://www.rtve.es/radioplayer/emisoras/rne5_alicante/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "cb771384-edfa-4b16-add6-201cd885b2ab": {
-  "name": "Espana Network",
-  "homepage": null,
-  "checked": "2026-11-08",
-  "reason": "nothing confirms it"
- },
- "f6aa30b8-7c57-4445-a2a0-ad87443de057": {
-  "name": "Zeno FM Dire Straits Radio",
-  "homepage": "https://zeno.fm/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
  },
  "9170bbe6-5c70-11e8-b0ce-52543be04c81": {
   "name": "Radio Utopía",
@@ -4539,6 +4659,18 @@
    "why": "only one of that name"
   }
  },
+ "f6aa30b8-7c57-4445-a2a0-ad87443de057": {
+  "name": "Zeno FM Dire Straits Radio",
+  "homepage": "https://zeno.fm/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "cb771384-edfa-4b16-add6-201cd885b2ab": {
+  "name": "Espana Network",
+  "homepage": null,
+  "checked": "2026-11-08",
+  "reason": "nothing confirms it"
+ },
  "9c484f4a-418c-4d6c-be62-cf117ee1747b": {
   "name": "Radio 5 RNE Almería",
   "homepage": "https://www.rtve.es/radio/radio5/",
@@ -4551,18 +4683,6 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "3525e74e-2728-4703-b0cc-9d2f5ac6907b": {
-  "name": "Radio Radio Network Spain",
-  "homepage": "https://radioradio.es/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s114420",
-   "name": "Radio Radio Network",
-   "location": "Malaga, Spain",
-   "logo": "https://cdn-profiles.tunein.com/s114420/images/logoq.jpg?t=636712448750370000",
-   "why": "website"
-  }
- },
  "52f24fb1-243d-4ea2-bd3a-4ea783cd96b0": {
   "name": "Ibiza Sonica | Sonica Futura",
   "homepage": "https://www.ibizasonica.com/livestreams/sonica-futura/1035",
@@ -4572,6 +4692,18 @@
    "name": "Ibiza Sonica Radio",
    "location": "Ibiza, Spain",
    "logo": "https://cdn-radiotime-logos.tunein.com/s78109q.png",
+   "why": "website"
+  }
+ },
+ "3525e74e-2728-4703-b0cc-9d2f5ac6907b": {
+  "name": "Radio Radio Network Spain",
+  "homepage": "https://radioradio.es/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s114420",
+   "name": "Radio Radio Network",
+   "location": "Malaga, Spain",
+   "logo": "https://cdn-profiles.tunein.com/s114420/images/logoq.jpg?t=636712448750370000",
    "why": "website"
   }
  },
@@ -4599,6 +4731,12 @@
    "why": "website, only one of that name"
   }
  },
+ "3219b45f-26fb-43a4-a060-581183ce8500": {
+  "name": "DOOM Radio - Beats to Rip/Tear to",
+  "homepage": "https://dcealopez.es/rip-tear-radio/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
  "3edeabd9-3518-4326-9140-84c13c2d4436": {
   "name": "Voltaje",
   "homepage": "https://tunerplay.com/emisoras/voltaje/",
@@ -4608,12 +4746,6 @@
  "6b78cffa-44c3-42d6-93f1-4ad7e1f0ce47": {
   "name": "Radio 5 Zamora",
   "homepage": "http://www.rtve.es/radioplayer/emisoras/rne5_zamora/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "3219b45f-26fb-43a4-a060-581183ce8500": {
-  "name": "DOOM Radio - Beats to Rip/Tear to",
-  "homepage": "https://dcealopez.es/rip-tear-radio/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -4629,11 +4761,17 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "859920f5-2ced-428d-88ff-9bedab10c6ce": {
-  "name": "Mallorca-1 (FM 88.2 · 103.0 · DAB+)",
-  "homepage": "http://mallorca1.com/",
+ "6092f38b-a2c9-46b6-9f50-9323218b5216": {
+  "name": "24FM Axarquía 103.9",
+  "homepage": "https://www.axarquiaplus.es/",
   "checked": "2026-11-08",
-  "reason": "none in its country"
+  "match": {
+   "id": "s201417",
+   "name": "24 FM Axarquia",
+   "location": "Malaga, Spain",
+   "logo": "https://cdn-profiles.tunein.com/s201417/images/logoq.jpg?t=637699079790000000",
+   "why": "website, frequency, only one of that name"
+  }
  },
  "3b84b671-a627-4185-86e4-152fbc27f310": {
   "name": "Radio Red",
@@ -4653,17 +4791,11 @@
   "checked": "2026-11-08",
   "reason": "nothing confirms it"
  },
- "6092f38b-a2c9-46b6-9f50-9323218b5216": {
-  "name": "24FM Axarquía 103.9",
-  "homepage": "https://www.axarquiaplus.es/",
+ "859920f5-2ced-428d-88ff-9bedab10c6ce": {
+  "name": "Mallorca-1 (FM 88.2 · 103.0 · DAB+)",
+  "homepage": "http://mallorca1.com/",
   "checked": "2026-11-08",
-  "match": {
-   "id": "s201417",
-   "name": "24 FM Axarquia",
-   "location": "Malaga, Spain",
-   "logo": "https://cdn-profiles.tunein.com/s201417/images/logoq.jpg?t=637699079790000000",
-   "why": "website, frequency, only one of that name"
-  }
+  "reason": "none in its country"
  },
  "796f548f-382e-46eb-8738-00d42308befe": {
   "name": "Lounge & Coffee Radio",
@@ -4699,6 +4831,12 @@
   "name": "VibesFM",
   "homepage": "https://vibesfm.blueglint.uk/",
   "checked": "2026-12-07",
+  "reason": "no station of that name"
+ },
+ "63dd5d75-855f-4e7e-9570-b8d3b338c016": {
+  "name": "Perfect Deep Radio",
+  "homepage": "https://perfect-radio.com/perfect-deephouse.html",
+  "checked": "2026-12-11",
   "reason": "no station of that name"
  },
  "005d4865-d4a4-42bf-a4dd-a8127d9c59c5": {
@@ -4767,21 +4905,15 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "77ff2da8-6fd2-11ea-b1cf-52543be04c81": {
-  "name": "Radio Cavolo",
-  "homepage": "https://www.radiocavolo.org/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "697cbf25-8cd5-49e6-bf3d-f4e20f797140": {
-  "name": "RMC Jazz",
-  "homepage": "https://www.radiomontecarlo.net/sezioni/12179/radio-monte-carlo-jazz",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "d07fb390-7faf-11e8-a43d-52543be04c81": {
   "name": "RMC Party",
   "homepage": "http://www.radiomontecarlo.net/sezioni/1923/rmc-party",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "ba5da39d-2907-11e9-a80b-52543be04c81": {
+  "name": "MUSIC STAR Queen",
+  "homepage": "https://www.virginradio.it/sezioni/1981/music-star-queen",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -4791,9 +4923,9 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "ba5da39d-2907-11e9-a80b-52543be04c81": {
-  "name": "MUSIC STAR Queen",
-  "homepage": "https://www.virginradio.it/sezioni/1981/music-star-queen",
+ "697cbf25-8cd5-49e6-bf3d-f4e20f797140": {
+  "name": "RMC Jazz",
+  "homepage": "https://www.radiomontecarlo.net/sezioni/12179/radio-monte-carlo-jazz",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -4809,15 +4941,15 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "ed5388e2-d071-4369-af0c-d09a2e26c952": {
-  "name": "United Music Italia 2000",
-  "homepage": "https://www.unitedmusic.com/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "a1622d2e-280f-4b21-ac4c-6ff3daf3971e": {
   "name": "RMC Running",
   "homepage": "https://www.radiomontecarlo.net/sezioni/11947/running-radio",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "77ff2da8-6fd2-11ea-b1cf-52543be04c81": {
+  "name": "Radio Cavolo",
+  "homepage": "https://www.radiocavolo.org/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -4833,6 +4965,12 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
+ "ed5388e2-d071-4369-af0c-d09a2e26c952": {
+  "name": "United Music Italia 2000",
+  "homepage": "https://www.unitedmusic.com/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
  "04284ca0-3852-46cc-b6f7-8a28b82c0587": {
   "name": "RMC R&B",
   "homepage": "https://www.radiomontecarlo.net/sezioni/12052/radio-monte-carlo-r-b",
@@ -4845,21 +4983,9 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "6544cccf-7d38-4777-8f19-59c0ec85ee5a": {
-  "name": "RMC Summer",
-  "homepage": "https://www.radiomontecarlo.net/sezioni/12211/radio-monte-carlo-summer",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "b95c4f97-d4c2-4f66-9a86-8d0e9ba5f6e0": {
   "name": "United Music Cinema",
   "homepage": "https://www.unitedmusic.com/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "962d87bc-0601-11e8-ae97-52543be04c81": {
-  "name": "MUSIC STAR Ligabue",
-  "homepage": "http://www.unitedmusic.it/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -4868,6 +4994,18 @@
   "homepage": "https://www.radiodigitalia.net/",
   "checked": "2026-11-08",
   "reason": "nothing confirms it"
+ },
+ "6544cccf-7d38-4777-8f19-59c0ec85ee5a": {
+  "name": "RMC Summer",
+  "homepage": "https://www.radiomontecarlo.net/sezioni/12211/radio-monte-carlo-summer",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "962d87bc-0601-11e8-ae97-52543be04c81": {
+  "name": "MUSIC STAR Ligabue",
+  "homepage": "http://www.unitedmusic.it/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
  },
  "0af0f6c6-a779-4333-9975-2058383fa725": {
   "name": "United Music Movies Pop",
@@ -4911,15 +5049,15 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "9635986b-0601-11e8-ae97-52543be04c81": {
-  "name": "MUSIC STAR Elisa",
-  "homepage": "http://www.unitedmusic.it/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "2a10785b-7aea-4f70-8b0a-aa9c7b9259da": {
   "name": "RADIO PRECISA I più trasmessi dal 1975 ad oggi",
   "homepage": "http://www.radioprecisa.it/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "9635986b-0601-11e8-ae97-52543be04c81": {
+  "name": "MUSIC STAR Elisa",
+  "homepage": "http://www.unitedmusic.it/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -4977,23 +5115,29 @@
   "checked": "2026-11-08",
   "reason": "none in its country"
  },
- "c0a80b16-14db-4fa8-84c4-94e9162a3502": {
-  "name": "Radio Furgoncino",
-  "homepage": "https://www.radiofurgoncino.xyz/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "2e26ad4b-9e8a-4024-82ce-467cb61c0693": {
   "name": "RMC Music Star Giorgia",
   "homepage": "https://www.radiomontecarlo.net/sezioni/10490/music-star-giorgia",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
+ "f768db9e-bb3e-4b2c-b61a-dabc83f80afa": {
+  "name": "ELECTROLOUNGE",
+  "homepage": "https://laut.fm/electrolounge",
+  "checked": "2026-11-09",
+  "reason": "none in its country"
+ },
  "5657ea91-b615-4388-a7c1-c82db61899f0": {
   "name": "RADIOGAIA",
   "homepage": "https://laut.fm/radiogaia",
   "checked": "2026-11-08",
   "reason": "none in its country"
+ },
+ "c0a80b16-14db-4fa8-84c4-94e9162a3502": {
+  "name": "Radio Furgoncino",
+  "homepage": "https://www.radiofurgoncino.xyz/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
  },
  "a54c8333-642e-11ea-be63-52543be04c81": {
   "name": "Radio Città Futura",
@@ -5031,18 +5175,6 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "f768db9e-bb3e-4b2c-b61a-dabc83f80afa": {
-  "name": "ELECTROLOUNGE",
-  "homepage": "https://laut.fm/electrolounge",
-  "checked": "2026-11-09",
-  "reason": "none in its country"
- },
- "50487a4e-29ca-4a5e-97ba-745d7e9f5833": {
-  "name": "Radio Sunbeat",
-  "homepage": "https://radiosunbeat.com/",
-  "checked": "2026-11-08",
-  "reason": "none in its country"
- },
  "567ab2a7-ed58-478f-b7eb-facbc82ac2f5": {
   "name": "Franco Califano",
   "homepage": "https://zeno.fm/radio/web-radio-network-franco-califano/",
@@ -5052,6 +5184,12 @@
  "a25fad6d-2a11-40ac-a239-75612cbe79f1": {
   "name": "Nation 70s",
   "homepage": "https://listen-nation.sharp-stream.com/nationradio70s.mp3",
+  "checked": "2026-11-08",
+  "reason": "none in its country"
+ },
+ "50487a4e-29ca-4a5e-97ba-745d7e9f5833": {
+  "name": "Radio Sunbeat",
+  "homepage": "https://radiosunbeat.com/",
   "checked": "2026-11-08",
   "reason": "none in its country"
  },
@@ -5115,6 +5253,12 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
+ "57e119f4-e93c-49dd-98bf-e60b35c860cf": {
+  "name": "Apocalix Radio",
+  "homepage": "https://apocalixradio.pmsi.it/",
+  "checked": "2026-12-10",
+  "reason": "no station of that name"
+ },
  "8acdd459-6875-45ac-b3d6-152ef67b6df5": {
   "name": "Radio Valnevera",
   "homepage": "https://www.radiovalnevera.it/",
@@ -5126,12 +5270,6 @@
    "logo": "https://cdn-profiles.tunein.com/s353257/images/logoq.jpg?t=639074646390000000",
    "why": "website, only one of that name"
   }
- },
- "57e119f4-e93c-49dd-98bf-e60b35c860cf": {
-  "name": "Apocalix Radio",
-  "homepage": "https://apocalixradio.pmsi.it/",
-  "checked": "2026-12-10",
-  "reason": "no station of that name"
  },
  "4aa29aa0-752b-411c-be74-7a4bb6b231cb": {
   "name": "Radio NEB",
@@ -5307,18 +5445,6 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "6252f890-348d-11ea-ac52-52543be04c81": {
-  "name": "Slam! The Boom Room",
-  "homepage": "https://www.slam.nl/digitalestations",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s253880",
-   "name": "SLAM! The Boom Room",
-   "location": "Netherlands",
-   "logo": "https://cdn-profiles.tunein.com/s253880/images/logoq.png?t=638930388310000000",
-   "why": "website, only one of that name"
-  }
- },
  "dfbad1f3-3534-44fd-90dd-2da4837344a2": {
   "name": "Radio Veronica Live",
   "homepage": "https://www.radioveronica.nl/",
@@ -5329,6 +5455,18 @@
    "location": "Amsterdam, Netherlands",
    "logo": "https://cdn-profiles.tunein.com/s6717/images/logoq.jpg?t=637775307950000000",
    "why": "website"
+  }
+ },
+ "6252f890-348d-11ea-ac52-52543be04c81": {
+  "name": "Slam! The Boom Room",
+  "homepage": "https://www.slam.nl/digitalestations",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s253880",
+   "name": "SLAM! The Boom Room",
+   "location": "Netherlands",
+   "logo": "https://cdn-profiles.tunein.com/s253880/images/logoq.png?t=638930388310000000",
+   "why": "website, only one of that name"
   }
  },
  "08e31de8-ffe3-4a42-92f5-99c0150bc0ce": {
@@ -5349,18 +5487,6 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "a2690cef-0049-4fc0-96af-de5dc76e2ac2": {
-  "name": "Amsterdam Funk Channel (AFC)",
-  "homepage": "https://www.afc.fm/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s133330",
-   "name": "Amsterdam Funk Channel",
-   "location": "Netherlands",
-   "logo": "https://cdn-profiles.tunein.com/s133330/images/logoq.jpg?t=637442492840000000",
-   "why": "website"
-  }
- },
  "c4eba97e-d692-43ed-8735-73e12e4b6f32": {
   "name": "Radio Continu",
   "homepage": "https://radiocontinu.nl/",
@@ -5373,17 +5499,23 @@
    "why": "website, only one of that name"
   }
  },
+ "a2690cef-0049-4fc0-96af-de5dc76e2ac2": {
+  "name": "Amsterdam Funk Channel (AFC)",
+  "homepage": "https://www.afc.fm/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s133330",
+   "name": "Amsterdam Funk Channel",
+   "location": "Netherlands",
+   "logo": "https://cdn-profiles.tunein.com/s133330/images/logoq.jpg?t=637442492840000000",
+   "why": "website"
+  }
+ },
  "66663dfc-fbaf-4f19-a240-7f2703b93f5f": {
   "name": "DANCE.FM :: The Beat of Amsterdam ::",
   "homepage": "https://dance.fm/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
- },
- "66b9ebaf-09c8-4f15-9afe-11009c8f21eb": {
-  "name": "Slow Radio",
-  "homepage": null,
-  "checked": "2026-11-08",
-  "reason": "none in its country"
  },
  "f33431f6-fbe9-44ea-8103-964ceb6f0d72": {
   "name": "AmorFM",
@@ -5391,9 +5523,21 @@
   "checked": "2026-11-09",
   "reason": "nothing confirms it"
  },
+ "66b9ebaf-09c8-4f15-9afe-11009c8f21eb": {
+  "name": "Slow Radio",
+  "homepage": null,
+  "checked": "2026-11-08",
+  "reason": "none in its country"
+ },
  "36f80316-fd28-4ae5-b797-30a095826a02": {
   "name": "Pinguin Indie",
   "homepage": "https://pinguinradio.com/player/pinguinindie",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "dc35b6d4-e4f0-48d1-b7c0-c947580a49d4": {
+  "name": "SunriseFM",
+  "homepage": "https://www.sunrisefm.eu/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -5403,34 +5547,22 @@
   "checked": "2026-11-08",
   "reason": "nothing confirms it"
  },
- "dc35b6d4-e4f0-48d1-b7c0-c947580a49d4": {
-  "name": "SunriseFM",
-  "homepage": "https://www.sunrisefm.eu/",
+ "af34b7b2-2d58-11ea-aa0c-52543be04c81": {
+  "name": "Delta Piraat",
+  "homepage": "http://deltafm.nl/deltapiraat/",
   "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "8bde956c-f33e-4cee-9772-5f8fb30a0b33": {
-  "name": "Magic FM",
-  "homepage": "https://www.magicfm.nl/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s326094",
-   "name": "Magic FM",
-   "location": "Netherlands",
-   "logo": "https://cdn-profiles.tunein.com/s326094/images/logoq.jpg?t=638415196460000000",
-   "why": "website"
-  }
- },
- "a324a94d-2166-42b0-a782-9a06e382ae60": {
-  "name": "Radio Time Out Trance",
-  "homepage": "https://rto-online.pl/",
-  "checked": "2026-11-21",
-  "reason": "no station of that name"
+  "reason": "nothing confirms it"
  },
  "af35355e-a601-4530-a806-0a18d42a52c6": {
   "name": "Radion Veronica Top 1000 AllerTijden",
   "homepage": "https://www.radioveronica.nl/",
   "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "a324a94d-2166-42b0-a782-9a06e382ae60": {
+  "name": "Radio Time Out Trance",
+  "homepage": "https://rto-online.pl/",
+  "checked": "2026-11-21",
   "reason": "no station of that name"
  },
  "0ffe4b19-3c2b-4283-9c5b-80ff21950784": {
@@ -5451,11 +5583,11 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "af34b7b2-2d58-11ea-aa0c-52543be04c81": {
-  "name": "Delta Piraat",
-  "homepage": "http://deltafm.nl/deltapiraat/",
+ "d3c011d3-8239-491f-bbf8-90f5032a1540": {
+  "name": "Studio040",
+  "homepage": "https://studio040.nl/",
   "checked": "2026-11-08",
-  "reason": "nothing confirms it"
+  "reason": "no station of that name"
  },
  "9719c3de-3975-42d5-b182-0489768d4f96": {
   "name": "Amsterdam Funk Channel",
@@ -5475,12 +5607,6 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "f66edc4d-50e5-49a9-b804-7b65eb4a48e8": {
-  "name": "80's Hitradio",
-  "homepage": "https://s22.myradiostream.com/7728/listen.mp3",
-  "checked": "2026-11-08",
-  "reason": "nothing confirms it"
- },
  "71dace4c-5af8-497c-94bc-dfcf6c8522f8": {
   "name": "Radio Maria Nederland",
   "homepage": "https://www.radiomaria.nl/",
@@ -5499,11 +5625,23 @@
   "checked": "2026-11-08",
   "reason": "nothing confirms it"
  },
- "d3c011d3-8239-491f-bbf8-90f5032a1540": {
-  "name": "Studio040",
-  "homepage": "https://studio040.nl/",
+ "8bde956c-f33e-4cee-9772-5f8fb30a0b33": {
+  "name": "Magic FM",
+  "homepage": "https://www.magicfm.nl/",
   "checked": "2026-11-08",
-  "reason": "no station of that name"
+  "match": {
+   "id": "s326094",
+   "name": "Magic FM",
+   "location": "Netherlands",
+   "logo": "https://cdn-profiles.tunein.com/s326094/images/logoq.jpg?t=638415196460000000",
+   "why": "website"
+  }
+ },
+ "f66edc4d-50e5-49a9-b804-7b65eb4a48e8": {
+  "name": "80's Hitradio",
+  "homepage": "https://s22.myradiostream.com/7728/listen.mp3",
+  "checked": "2026-11-08",
+  "reason": "nothing confirms it"
  },
  "7a5fe964-82ba-4354-b3e5-4c2dbc6fb635": {
   "name": "Slam! 40",
@@ -5523,11 +5661,17 @@
    "why": "website, only one of that name"
   }
  },
- "d569576f-c908-4dde-a794-7fdd2189dd7a": {
-  "name": "keizerstad classic",
-  "homepage": "https://keizerstad.nl/",
+ "e7627142-cc35-4d1e-a12f-c80877f1cc57": {
+  "name": "happy.radio (NL)",
+  "homepage": "https://happy.radio/",
+  "checked": "2026-11-16",
+  "reason": "nothing confirms it"
+ },
+ "bb7572df-2619-43fd-9ce1-c2a288671fe2": {
+  "name": "Noise Radio",
+  "homepage": "https://noise-radio.com/",
   "checked": "2026-11-08",
-  "reason": "no station of that name"
+  "reason": "none in its country"
  },
  "97464fa0-f43b-4d04-b35a-2d2d0f5e88fc": {
   "name": "BNR nieuwsradio - http",
@@ -5541,11 +5685,17 @@
    "why": "website, only one of that name"
   }
  },
- "e7627142-cc35-4d1e-a12f-c80877f1cc57": {
-  "name": "happy.radio (NL)",
-  "homepage": "https://happy.radio/",
-  "checked": "2026-11-16",
-  "reason": "nothing confirms it"
+ "d569576f-c908-4dde-a794-7fdd2189dd7a": {
+  "name": "keizerstad classic",
+  "homepage": "https://keizerstad.nl/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "5d225d4d-1a3e-457f-bdb6-1b6b5859382f": {
+  "name": "Arrow",
+  "homepage": "https://stream.player.arrow.nl/arrow",
+  "checked": "2026-11-08",
+  "reason": "none in its country"
  },
  "c868dd61-953f-4a87-8a62-e054f2b4912e": {
   "name": "BNR Business Beats",
@@ -5558,18 +5708,6 @@
    "logo": "https://cdn-profiles.tunein.com/s331681/images/logoq.jpg?t=639114035290000000",
    "why": "website, only one of that name"
   }
- },
- "bb7572df-2619-43fd-9ce1-c2a288671fe2": {
-  "name": "Noise Radio",
-  "homepage": "https://noise-radio.com/",
-  "checked": "2026-11-08",
-  "reason": "none in its country"
- },
- "5d225d4d-1a3e-457f-bdb6-1b6b5859382f": {
-  "name": "Arrow",
-  "homepage": "https://stream.player.arrow.nl/arrow",
-  "checked": "2026-11-08",
-  "reason": "none in its country"
  },
  "4e517511-a489-4a19-b8fb-492241b276ee": {
   "name": "Alex FM Non Stop Hits",
@@ -5587,18 +5725,6 @@
    "location": "Netherlands",
    "logo": "https://cdn-profiles.tunein.com/s183166/images/logoq.png?t=636939529690000000",
    "why": "only one of that name"
-  }
- },
- "846d8d2e-9a5a-4cba-8ea7-fd62bcfeb708": {
-  "name": "Fomix",
-  "homepage": "https://fomix.nl/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s341766",
-   "name": "Radio Fomix",
-   "location": "Zoetermeer & Goeree-Overflakkee, Netherlands",
-   "logo": "https://cdn-profiles.tunein.com/s341766/images/logoq.png?t=638793931890000000",
-   "why": "website"
   }
  },
  "35b575a7-8726-4587-96b7-7e0c791f421b": {
@@ -5635,6 +5761,18 @@
    "location": "Nijkerk, Netherlands",
    "logo": "https://cdn-profiles.tunein.com/s113570/images/logoq.jpg?t=636936132670000000",
    "why": "website, only one of that name"
+  }
+ },
+ "846d8d2e-9a5a-4cba-8ea7-fd62bcfeb708": {
+  "name": "Fomix",
+  "homepage": "https://fomix.nl/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s341766",
+   "name": "Radio Fomix",
+   "location": "Zoetermeer & Goeree-Overflakkee, Netherlands",
+   "logo": "https://cdn-profiles.tunein.com/s341766/images/logoq.png?t=638793931890000000",
+   "why": "website"
   }
  },
  "71a23f09-d2dc-4a8a-bc0b-994a18751753": {
@@ -5733,18 +5871,6 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "e792c238-3145-4535-a383-6317edcfb227": {
-  "name": "RTL Lounge",
-  "homepage": null,
-  "checked": "2026-12-06",
-  "reason": "no station of that name"
- },
- "9a9e3a43-28d3-4306-b77e-b45f77d45b21": {
-  "name": "VEGA 8091 - Otis on the mic (AI-run radio)",
-  "homepage": "https://fm.lazers.st/",
-  "checked": "2026-12-07",
-  "reason": "no station of that name"
- },
  "9ef647f1-c0bd-4404-b790-f53988223ffe": {
   "name": "Back to the 90s",
   "homepage": "https://laut.fm/",
@@ -5756,6 +5882,18 @@
   "homepage": "https://dancefm.net/",
   "checked": "2026-12-06",
   "reason": "nothing confirms it"
+ },
+ "e792c238-3145-4535-a383-6317edcfb227": {
+  "name": "RTL Lounge",
+  "homepage": null,
+  "checked": "2026-12-06",
+  "reason": "no station of that name"
+ },
+ "9a9e3a43-28d3-4306-b77e-b45f77d45b21": {
+  "name": "VEGA 8091 - Otis on the mic (AI-run radio)",
+  "homepage": "https://fm.lazers.st/",
+  "checked": "2026-12-07",
+  "reason": "no station of that name"
  },
  "59f13a3a-a1e9-4794-bd87-dbff768abd71": {
   "name": "Disco Factory",
@@ -5855,24 +5993,6 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "96193548-0601-11e8-ae97-52543be04c81": {
-  "name": "Rádio Barcelos",
-  "homepage": "http://radiobarcelos.com.pt/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s82123",
-   "name": "Rádio Barcelos",
-   "location": "Porto, Portugal",
-   "logo": "https://cdn-radiotime-logos.tunein.com/s82123q.png",
-   "why": "only one of that name"
-  }
- },
- "0602f873-4a47-4536-9039-bbbdee1ecc1d": {
-  "name": "M80 Rádio (AAC)",
-  "homepage": "https://m80.iol.pt/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "96198725-0601-11e8-ae97-52543be04c81": {
   "name": "Rádio Onda Viva",
   "homepage": "http://radioondaviva.pt/",
@@ -5884,6 +6004,12 @@
    "logo": "https://cdn-radiotime-logos.tunein.com/s84142q.png",
    "why": "website, only one of that name"
   }
+ },
+ "06b3a0bc-3feb-474e-931a-719d30399af8": {
+  "name": "M80 Rádio – Dance",
+  "homepage": "https://m80.iol.pt/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
  },
  "cff465ef-869b-4270-9839-b37708e13561": {
   "name": "SmoothFM Soul",
@@ -5897,8 +6023,8 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "06b3a0bc-3feb-474e-931a-719d30399af8": {
-  "name": "M80 Rádio – Dance",
+ "0602f873-4a47-4536-9039-bbbdee1ecc1d": {
+  "name": "M80 Rádio (AAC)",
   "homepage": "https://m80.iol.pt/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
@@ -5946,6 +6072,18 @@
   "checked": "2026-11-09",
   "reason": "no station of that name"
  },
+ "9619360d-0601-11e8-ae97-52543be04c81": {
+  "name": "Rádio Cidade Hoje",
+  "homepage": "http://cidadehoje.pt/wp/",
+  "checked": "2026-12-11",
+  "match": {
+   "id": "s82196",
+   "name": "Radio Cidade Hoje",
+   "location": "Porto, Portugal",
+   "logo": "https://cdn-radiotime-logos.tunein.com/s82196q.png",
+   "why": "website, only one of that name"
+  }
+ },
  "65c2e90d-0705-484c-9958-17af11871333": {
   "name": "Rádio Lisboa",
   "homepage": "https://radiolisboa.pt/",
@@ -5976,24 +6114,6 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "9618a6f6-0601-11e8-ae97-52543be04c81": {
-  "name": "Rádio Vidigueira",
-  "homepage": "http://www.radiovidigueira.com/",
-  "checked": "2026-11-23",
-  "match": {
-   "id": "s83603",
-   "name": "Radio Vidigueira",
-   "location": "Vidigueira, Portugal",
-   "logo": "https://cdn-radiotime-logos.tunein.com/s83603q.png",
-   "why": "website, only one of that name"
-  }
- },
- "9618e5ff-0601-11e8-ae97-52543be04c81": {
-  "name": "Rádio Clube de Sintra",
-  "homepage": "http://www.radiorcs.pt/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "8d7f68a9-d1c8-4a49-ad3e-69e56db8d280": {
   "name": "M80 Rádio – Soul",
   "homepage": "https://m80.iol.pt/",
@@ -6012,6 +6132,12 @@
    "why": "website, frequency, only one of that name"
   }
  },
+ "9619317f-0601-11e8-ae97-52543be04c81": {
+  "name": "Rádio Castrense",
+  "homepage": "http://www.radiocastrense.net/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
  "644f28f1-928a-4fc8-8f69-789476f9fafa": {
   "name": "La French Radio Portugal",
   "homepage": "https://www.lafrenchradio.pt/",
@@ -6024,21 +6150,21 @@
   "checked": "2026-11-21",
   "reason": "nothing confirms it"
  },
- "46dc6e29-8390-44f3-9d83-ff59d4a41fd9": {
-  "name": "Orbital Rádio",
-  "homepage": "https://orbital.pt/",
-  "checked": "2026-11-08",
+ "9618a6f6-0601-11e8-ae97-52543be04c81": {
+  "name": "Rádio Vidigueira",
+  "homepage": "http://www.radiovidigueira.com/",
+  "checked": "2026-11-23",
   "match": {
-   "id": "s15270",
-   "name": "Orbital FM",
-   "location": "Lisboa, Portugal",
-   "logo": "https://cdn-profiles.tunein.com/s15270/images/logoq.png?t=637183574800000000",
-   "why": "website"
+   "id": "s83603",
+   "name": "Radio Vidigueira",
+   "location": "Vidigueira, Portugal",
+   "logo": "https://cdn-radiotime-logos.tunein.com/s83603q.png",
+   "why": "website, only one of that name"
   }
  },
- "9619317f-0601-11e8-ae97-52543be04c81": {
-  "name": "Rádio Castrense",
-  "homepage": "http://www.radiocastrense.net/",
+ "9618e5ff-0601-11e8-ae97-52543be04c81": {
+  "name": "Rádio Clube de Sintra",
+  "homepage": "http://www.radiorcs.pt/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -6058,6 +6184,18 @@
    "location": "Lisboa, Portugal",
    "logo": "https://cdn-radiotime-logos.tunein.com/s83942q.png",
    "why": "only one of that name"
+  }
+ },
+ "46dc6e29-8390-44f3-9d83-ff59d4a41fd9": {
+  "name": "Orbital Rádio",
+  "homepage": "https://orbital.pt/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s15270",
+   "name": "Orbital FM",
+   "location": "Lisboa, Portugal",
+   "logo": "https://cdn-profiles.tunein.com/s15270/images/logoq.png?t=637183574800000000",
+   "why": "website"
   }
  },
  "961950e5-0601-11e8-ae97-52543be04c81": {
@@ -6102,6 +6240,12 @@
    "why": "website, only one of that name"
   }
  },
+ "9618a279-0601-11e8-ae97-52543be04c81": {
+  "name": "Rádio Ansiães",
+  "homepage": "http://www.radioansiaes.pt/",
+  "checked": "2026-12-04",
+  "reason": "no station of that name"
+ },
  "96198f99-0601-11e8-ae97-52543be04c81": {
   "name": "Rádio Popular Afifense",
   "homepage": "http://rpafifense.pt.vc/",
@@ -6125,12 +6269,6 @@
   "name": "Radio Record Porto",
   "homepage": "https://www.recordfm.pt/",
   "checked": "2026-11-09",
-  "reason": "no station of that name"
- },
- "9618a279-0601-11e8-ae97-52543be04c81": {
-  "name": "Rádio Ansiães",
-  "homepage": "http://www.radioansiaes.pt/",
-  "checked": "2026-12-04",
   "reason": "no station of that name"
  },
  "9619895a-0601-11e8-ae97-52543be04c81": {
@@ -6164,18 +6302,6 @@
   "homepage": "https://www.rtp.pt/play/zigzag/direto/radio",
   "checked": "2026-11-08",
   "reason": "no station of that name"
- },
- "65b0683c-6952-4ded-b542-439abaddddaf": {
-  "name": "Radio Marginal 98.1 FM",
-  "homepage": "https://marginal.fm/",
-  "checked": "2026-11-08",
-  "match": {
-   "id": "s25146",
-   "name": "Radio Marginal",
-   "location": "Lisboa, Portugal",
-   "logo": "https://cdn-profiles.tunein.com/s25146/images/logoq.png?t=636930057300000000",
-   "why": "website, frequency"
-  }
  },
  "96191361-0601-11e8-ae97-52543be04c81": {
   "name": "Rádio Montalegre",
@@ -6225,6 +6351,18 @@
   "homepage": "https://www.rcmafra.pt/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
+ },
+ "65b0683c-6952-4ded-b542-439abaddddaf": {
+  "name": "Radio Marginal 98.1 FM",
+  "homepage": "https://marginal.fm/",
+  "checked": "2026-11-08",
+  "match": {
+   "id": "s25146",
+   "name": "Radio Marginal",
+   "location": "Lisboa, Portugal",
+   "logo": "https://cdn-profiles.tunein.com/s25146/images/logoq.png?t=636930057300000000",
+   "why": "website, frequency"
+  }
  },
  "961976a8-0601-11e8-ae97-52543be04c81": {
   "name": "Rádio Elmo",
@@ -6338,17 +6476,17 @@
   "checked": "2026-11-21",
   "reason": "none in its country"
  },
- "866491e3-f607-4e8a-915f-fb1d3b682cd8": {
-  "name": "Radio Mirage - Italo Dance",
-  "homepage": "https://www.radiomirage.net/kanal-italodance/",
-  "checked": "2026-11-21",
-  "reason": "none in its country"
- },
  "96242f88-0601-11e8-ae97-52543be04c81": {
   "name": "Radio Dwójka (AAC)",
   "homepage": "http://www.polskieradio.pl/8,Dwojka",
   "checked": "2026-11-21",
   "reason": "no station of that name"
+ },
+ "866491e3-f607-4e8a-915f-fb1d3b682cd8": {
+  "name": "Radio Mirage - Italo Dance",
+  "homepage": "https://www.radiomirage.net/kanal-italodance/",
+  "checked": "2026-11-21",
+  "reason": "none in its country"
  },
  "2474b5ce-4888-11e9-80ab-52543be04c81": {
   "name": "Radio Mirage - Euro Dance",
@@ -6428,21 +6566,15 @@
   "checked": "2026-11-21",
   "reason": "none in its country"
  },
- "96115a67-0601-11e8-ae97-52543be04c81": {
-  "name": "Radio Chrzescijanin Muzyka instrumentalna",
-  "homepage": "http://radiochrzescijanin.pl/",
-  "checked": "2026-11-21",
-  "reason": "no station of that name"
- },
  "a6abb430-8f82-4ce6-8f5d-77337759024b": {
   "name": "4Music",
   "homepage": "https://mta4life.pl/",
   "checked": "2026-11-21",
   "reason": "none in its country"
  },
- "9822a0c8-4ffa-45e8-bd6a-41f9f0253638": {
-  "name": "Radio 7 Poland",
-  "homepage": "https://radio7.pl/",
+ "96115a67-0601-11e8-ae97-52543be04c81": {
+  "name": "Radio Chrzescijanin Muzyka instrumentalna",
+  "homepage": "http://radiochrzescijanin.pl/",
   "checked": "2026-11-21",
   "reason": "no station of that name"
  },
@@ -6452,15 +6584,27 @@
   "checked": "2026-11-21",
   "reason": "none in its country"
  },
+ "9822a0c8-4ffa-45e8-bd6a-41f9f0253638": {
+  "name": "Radio 7 Poland",
+  "homepage": "https://radio7.pl/",
+  "checked": "2026-11-21",
+  "reason": "no station of that name"
+ },
+ "cf6f339c-f510-4dea-8cf6-63149ed2240a": {
+  "name": "Radio Elka Miedziowe",
+  "homepage": "http://miedziowe.pl/",
+  "checked": "2026-11-21",
+  "reason": "no station of that name"
+ },
  "e9950e27-36c1-45c8-90b4-c367c77f9e09": {
   "name": "Radio Vanessa",
   "homepage": null,
   "checked": "2026-11-21",
   "reason": "none in its country"
  },
- "cf6f339c-f510-4dea-8cf6-63149ed2240a": {
-  "name": "Radio Elka Miedziowe",
-  "homepage": "http://miedziowe.pl/",
+ "a2ee625a-693d-4222-9770-9022e613ba30": {
+  "name": "RaveFM",
+  "homepage": "https://facebook.com/RaveFM/",
   "checked": "2026-11-21",
   "reason": "no station of that name"
  },
@@ -6473,12 +6617,6 @@
  "964aa576-0601-11e8-ae97-52543be04c81": {
   "name": "MojePolskieRadio - РАДИО ПОЛЬША",
   "homepage": "http://moje.polskieradio.pl/OtherChannels/Radio_Poland_East.aspx",
-  "checked": "2026-11-21",
-  "reason": "no station of that name"
- },
- "a2ee625a-693d-4222-9770-9022e613ba30": {
-  "name": "RaveFM",
-  "homepage": "https://facebook.com/RaveFM/",
   "checked": "2026-11-21",
   "reason": "no station of that name"
  },
@@ -6524,6 +6662,12 @@
   "checked": "2026-11-21",
   "reason": "no station of that name"
  },
+ "7427d744-2b56-4390-b79e-30772a1ea939": {
+  "name": "FUTRZAK.FM - 320kbps",
+  "homepage": "https://futrzak.fm/",
+  "checked": "2026-11-21",
+  "reason": "no station of that name"
+ },
  "e3a19b66-c8b0-4e06-8058-73bd67b45f06": {
   "name": "Radio Cyganeczka",
   "homepage": "https://cyganeczka-janeczka.pl/",
@@ -6542,10 +6686,10 @@
   "checked": "2026-11-21",
   "reason": "no station of that name"
  },
- "7427d744-2b56-4390-b79e-30772a1ea939": {
-  "name": "FUTRZAK.FM - 320kbps",
-  "homepage": "https://futrzak.fm/",
-  "checked": "2026-11-21",
+ "623ba9ed-7af1-11ea-8a3b-52543be04c81": {
+  "name": "Rekord Radio Świętokrzyskie",
+  "homepage": "https://pl-pl.facebook.com/rekord.swietokrzyskie",
+  "checked": "2026-12-11",
   "reason": "no station of that name"
  },
  "8ce88be3-e637-4247-8119-ea4f9aac8234": {
@@ -6575,6 +6719,12 @@
  "cbadad19-3a73-4376-a6e0-a470b9729937": {
   "name": "RADIO RTO TRANCE",
   "homepage": "http://rtotrance.pl/",
+  "checked": "2026-11-21",
+  "reason": "no station of that name"
+ },
+ "958073b3-a8e4-4371-a3a0-d23985d05d6f": {
+  "name": "Radio Fama Slupsk",
+  "homepage": "https://radiofama.com.pl/",
   "checked": "2026-11-21",
   "reason": "no station of that name"
  },
@@ -6611,12 +6761,6 @@
  "e0c35897-4de0-4769-8321-799c1702a074": {
   "name": "Idź Pod Prąd FM",
   "homepage": null,
-  "checked": "2026-11-21",
-  "reason": "no station of that name"
- },
- "958073b3-a8e4-4371-a3a0-d23985d05d6f": {
-  "name": "Radio Fama Slupsk",
-  "homepage": "https://radiofama.com.pl/",
   "checked": "2026-11-21",
   "reason": "no station of that name"
  },
@@ -6686,15 +6830,15 @@
   "checked": "2026-11-21",
   "reason": "none in its country"
  },
- "00c89cad-bdc3-4d42-93dc-c61c628d5522": {
-  "name": "Bohema Radio",
-  "homepage": "https://bohemaradio.pl/",
-  "checked": "2026-11-21",
-  "reason": "no station of that name"
- },
  "f0cb108c-546b-433e-9077-00f89bc13b57": {
   "name": "DzikieRadio",
   "homepage": "https://dzikieradio.pl/",
+  "checked": "2026-11-21",
+  "reason": "no station of that name"
+ },
+ "00c89cad-bdc3-4d42-93dc-c61c628d5522": {
+  "name": "Bohema Radio",
+  "homepage": "https://bohemaradio.pl/",
   "checked": "2026-11-21",
   "reason": "no station of that name"
  },
@@ -6740,17 +6884,17 @@
   "checked": "2026-11-21",
   "reason": "no station of that name"
  },
- "6a79994a-fd69-4e85-8438-e482b041af9f": {
-  "name": "ENERGIA FM",
-  "homepage": "https://hosterion.pl/",
-  "checked": "2026-11-30",
-  "reason": "none in its country"
- },
  "caa7c676-c323-4d52-8d28-6413310f5fd1": {
   "name": "msRADIO 90s OK",
   "homepage": "https://msradio.pl/",
   "checked": "2026-11-21",
   "reason": "no station of that name"
+ },
+ "6a79994a-fd69-4e85-8438-e482b041af9f": {
+  "name": "ENERGIA FM",
+  "homepage": "https://hosterion.pl/",
+  "checked": "2026-11-30",
+  "reason": "none in its country"
  },
  "8cad15ad-b271-4200-a174-9461a0df673e": {
   "name": "HOID RADIO",
@@ -6920,15 +7064,15 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "bc97d762-e996-44da-93f6-5769cadd2059": {
-  "name": "Lightness of Rock",
-  "homepage": "https://zeno.fm/lightnessrock/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "625a8b32-54e2-4458-b06d-a14157aa57f7": {
   "name": "Radio Nova Instrumental",
   "homepage": "https://streaming.radioempresabrasil.com.br/proxy/novainstrumental/stream",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "bc97d762-e996-44da-93f6-5769cadd2059": {
+  "name": "Lightness of Rock",
+  "homepage": "https://zeno.fm/lightnessrock/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -6944,15 +7088,15 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "360ca421-3424-43a5-ae9e-9a239f6db472": {
-  "name": "MGT LOVE HITS",
-  "homepage": "https://www.mgtradio.net/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "cc1d42e7-85ba-49e1-a085-a43840b6318f": {
   "name": "BRADO RADIO",
   "homepage": "https://bradoradio.com.br/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "360ca421-3424-43a5-ae9e-9a239f6db472": {
+  "name": "MGT LOVE HITS",
+  "homepage": "https://www.mgtradio.net/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -6992,15 +7136,9 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "56b29eb1-f513-49ef-a6d4-4c46e0a2f4b0": {
-  "name": "89 Rock Goiânia",
-  "homepage": null,
-  "checked": "2026-11-09",
-  "reason": "no station of that name"
- },
- "7c1cc836-6e47-4675-beb4-ee8ca29f04e0": {
-  "name": "NuMetal 1.0 - JubsTones",
-  "homepage": "https://stream.zeno.fm/zg3ps1ckoeiuv",
+ "3d72d9ae-d7e4-4742-b901-d9fa6e49a8a6": {
+  "name": "Mundo Livre FM",
+  "homepage": "https://mundolivrefm.com.br/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -7010,22 +7148,22 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "f509ca0d-b4fd-44fa-bf88-5a20ddbc7e2d": {
-  "name": "012 Rock News",
-  "homepage": "https://www.012news.com.br/",
-  "checked": "2026-11-21",
-  "reason": "no station of that name"
- },
- "3d72d9ae-d7e4-4742-b901-d9fa6e49a8a6": {
-  "name": "Mundo Livre FM",
-  "homepage": "https://mundolivrefm.com.br/",
-  "checked": "2026-11-08",
+ "56b29eb1-f513-49ef-a6d4-4c46e0a2f4b0": {
+  "name": "89 Rock Goiânia",
+  "homepage": null,
+  "checked": "2026-11-09",
   "reason": "no station of that name"
  },
  "487a6dc9-07d0-4d47-9da8-10c3b7a56e2c": {
   "name": "SAD MUSIC l Radio RighRise (Compre sua Radio - Instagram:@jpdofunk.ofc",
   "homepage": "http://jpdofunk3.com.br:2020/public/8242",
   "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "f509ca0d-b4fd-44fa-bf88-5a20ddbc7e2d": {
+  "name": "012 Rock News",
+  "homepage": "https://www.012news.com.br/",
+  "checked": "2026-11-21",
   "reason": "no station of that name"
  },
  "63a58962-2491-46b3-a813-c7751510e4d0": {
@@ -7045,6 +7183,12 @@
   "homepage": "https://servidor26-4.brlogic.com:8006/live",
   "checked": "2026-11-08",
   "reason": "nothing confirms it"
+ },
+ "7c1cc836-6e47-4675-beb4-ee8ca29f04e0": {
+  "name": "NuMetal 1.0 - JubsTones",
+  "homepage": "https://stream.zeno.fm/zg3ps1ckoeiuv",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
  },
  "1b31973c-7180-4d25-b19d-7825afa8298e": {
   "name": "Rádio Evangelizar",
@@ -7100,21 +7244,27 @@
    "why": "frequency, only one of that name"
   }
  },
+ "b5da1b5e-9b00-44eb-b86b-a6997f1bdf92": {
+  "name": "Rádio USP 107.9 FM",
+  "homepage": "https://usp.br/radiousp/",
+  "checked": "2026-11-09",
+  "reason": "no station of that name"
+ },
  "9932609a-b3d8-4d16-8a51-c2cccedf958f": {
   "name": "RC FM 98,1",
   "homepage": "https://rcfm.com.br/",
   "checked": "2026-11-08",
   "reason": "none in its country"
  },
+ "913ad0d1-dbc9-4946-9035-6185387beedf": {
+  "name": "Rádio Marano FM",
+  "homepage": "https://www.maranofm.com/",
+  "checked": "2026-12-11",
+  "reason": "no station of that name"
+ },
  "5472237e-f2e2-41eb-b783-a3f63b225ffe": {
   "name": "Educadora FM Bahia- 107.5 fm",
   "homepage": "https://streaming.educadorafm.ba.gov.br/",
-  "checked": "2026-11-09",
-  "reason": "no station of that name"
- },
- "b5da1b5e-9b00-44eb-b86b-a6997f1bdf92": {
-  "name": "Rádio USP 107.9 FM",
-  "homepage": "https://usp.br/radiousp/",
   "checked": "2026-11-09",
   "reason": "no station of that name"
  },
@@ -7142,6 +7292,12 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
+ "ccabda07-5c37-446a-94ee-45dffd01bf5b": {
+  "name": "Rádio Sete Colinas FM",
+  "homepage": "http://www.setecolinasfm.com/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
  "da1db972-5954-433c-a87b-2a36aca7e346": {
   "name": "Educativa Inatel - 107,9 FM",
   "homepage": "https://inatel.br/radio/",
@@ -7154,15 +7310,21 @@
    "why": "website, frequency"
   }
  },
- "ccabda07-5c37-446a-94ee-45dffd01bf5b": {
-  "name": "Rádio Sete Colinas FM",
-  "homepage": "http://www.setecolinasfm.com/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "2828075f-61d3-4e00-9a99-a06164cee914": {
   "name": "Brega Hits",
   "homepage": "https://zeno.fm/radio/brega-webhits/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "d52af6c0-6557-45be-995b-2bb57f673472": {
+  "name": "Rede Blast",
+  "homepage": "https://redeblast.com/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "9b8abf01-0deb-4b96-85f1-dd7e45563415": {
+  "name": "Rádio Web Clube Sertanejo",
+  "homepage": "https://radiowebclubesertanejo.com/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -7184,18 +7346,6 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "9b8abf01-0deb-4b96-85f1-dd7e45563415": {
-  "name": "Rádio Web Clube Sertanejo",
-  "homepage": "https://radiowebclubesertanejo.com/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "d52af6c0-6557-45be-995b-2bb57f673472": {
-  "name": "Rede Blast",
-  "homepage": "https://redeblast.com/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "7874dd3f-76a4-4efb-ac08-bb8e66c1f939": {
   "name": "Rádio Zé Ramalho",
   "homepage": "https://zeno.fm/radio/radiozeramalho/",
@@ -7205,12 +7355,6 @@
  "e2eba979-a5ea-47e1-934d-71436d5f8247": {
   "name": "Rádio Rio Preto Internet",
   "homepage": "https://radioriopreto.com.br/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "cf4b3098-b6ff-4386-a8c6-b37b19b0b7ce": {
-  "name": "Mundo Livre FM Maringá 102.5",
-  "homepage": "https://mundolivrefm.com.br/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -7226,6 +7370,12 @@
    "why": "website, only one of that name"
   }
  },
+ "cf4b3098-b6ff-4386-a8c6-b37b19b0b7ce": {
+  "name": "Mundo Livre FM Maringá 102.5",
+  "homepage": "https://mundolivrefm.com.br/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
  "7350f94c-a369-4f27-aa4a-1b9ebea2a87f": {
   "name": "Dj Guu Ofc - (QBY-N1L) - Sigam no Instagram @guu_duvak @familia_duvak_ofc",
   "homepage": "http://jpdofunk3.com.br:2020/public/8262",
@@ -7235,6 +7385,12 @@
  "f917f555-045f-45ec-99cc-6f971834d886": {
   "name": "Sintoniza Rock",
   "homepage": "https://sintonizarock.com/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "3533ed9c-d371-4202-91a5-ab77aa600492": {
+  "name": "96 FM Maceió",
+  "homepage": "https://96noticias.com.br/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -7250,41 +7406,11 @@
   "checked": "2026-11-08",
   "reason": "none in its country"
  },
- "3533ed9c-d371-4202-91a5-ab77aa600492": {
-  "name": "96 FM Maceió",
-  "homepage": "https://96noticias.com.br/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "1aa0ed1f-65d2-4f88-9c50-c5aa9e880e00": {
   "name": "Fofinho Rock Club",
   "homepage": "https://fofinhorockclub.com.br/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
- },
- "d1412c96-dea6-479d-bcdd-c9acda0c9c7f": {
-  "name": "Rádio Santa Fé do Sul",
-  "homepage": "https://radiosantafedosul.com.br/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "6ce2b5a2-eebb-40b5-9ad5-1c76c7995128": {
-  "name": "Flash Hits",
-  "homepage": "https://flashhits.com.br/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "0dda9883-f824-46ff-8989-634daf5b53a3": {
-  "name": "Alagoas FM 102,5 Penedo",
-  "homepage": "https://fmalagoas.com.br/",
-  "checked": "2026-12-04",
-  "reason": "no station of that name"
- },
- "4977daca-10ee-4669-9e69-41f0e8d11b51": {
-  "name": "Rádio Futebol FM",
-  "homepage": "https://radiofutebolfm.com.br/",
-  "checked": "2026-11-08",
-  "reason": "nothing confirms it"
  },
  "97dc8412-9e22-4ce2-a3cb-7848d8e51092": {
   "name": "Radio Jauense",
@@ -7298,11 +7424,35 @@
    "why": "website, only one of that name"
   }
  },
+ "d1412c96-dea6-479d-bcdd-c9acda0c9c7f": {
+  "name": "Rádio Santa Fé do Sul",
+  "homepage": "https://radiosantafedosul.com.br/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "0dda9883-f824-46ff-8989-634daf5b53a3": {
+  "name": "Alagoas FM 102,5 Penedo",
+  "homepage": "https://fmalagoas.com.br/",
+  "checked": "2026-12-04",
+  "reason": "no station of that name"
+ },
  "1d29549e-b10e-4cd5-8937-ab5687d66ace": {
   "name": "Conexão FM 98,1",
   "homepage": "https://www.redeconexao.com.br/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
+ },
+ "6ce2b5a2-eebb-40b5-9ad5-1c76c7995128": {
+  "name": "Flash Hits",
+  "homepage": "https://flashhits.com.br/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "4977daca-10ee-4669-9e69-41f0e8d11b51": {
+  "name": "Rádio Futebol FM",
+  "homepage": "https://radiofutebolfm.com.br/",
+  "checked": "2026-11-08",
+  "reason": "nothing confirms it"
  },
  "2f72e27b-4089-4d25-b77a-09f2787a68de": {
   "name": "The Brother´s FM",
@@ -7362,6 +7512,12 @@
   "name": "Rádio Estação Pop",
   "homepage": "http://radioestacaopop.com/",
   "checked": "2026-12-04",
+  "reason": "no station of that name"
+ },
+ "cf6bf421-9e11-406d-aed9-470c1217039d": {
+  "name": "Rádio Hits Sertanejo",
+  "homepage": "https://stm.srvgarcia.com.br/",
+  "checked": "2026-12-11",
   "reason": "no station of that name"
  },
  "e60225c7-0326-43ca-97d0-725fa64fd671": {
@@ -7449,27 +7605,21 @@
   "checked": "2026-11-08",
   "reason": "none in its country"
  },
- "9640e227-0601-11e8-ae97-52543be04c81": {
-  "name": "XEX 730 \"W Deportes\" Mexico City, DF",
-  "homepage": "http://deportes2.televisa.com/tdw/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "962ca95e-0601-11e8-ae97-52543be04c81": {
   "name": "XHMORE \"More FM\" 98.9 FM Tijuana, BC",
   "homepage": "https://cadenanoticias.mx/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "963e0087-0601-11e8-ae97-52543be04c81": {
-  "name": "XHFO \"Radio RED\" 92.1 FM Mexico City, DF",
-  "homepage": "http://921redfm.com/",
+ "9640e227-0601-11e8-ae97-52543be04c81": {
+  "name": "XEX 730 \"W Deportes\" Mexico City, DF",
+  "homepage": "http://deportes2.televisa.com/tdw/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "96488ce4-0601-11e8-ae97-52543be04c81": {
-  "name": "XERC-FM 97.7 \"Radio Centro\" Mexico City, DF",
-  "homepage": "http://977.mx/",
+ "963e0087-0601-11e8-ae97-52543be04c81": {
+  "name": "XHFO \"Radio RED\" 92.1 FM Mexico City, DF",
+  "homepage": "http://921redfm.com/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -7484,6 +7634,12 @@
   "homepage": "https://www.radioesperanza.mx/",
   "checked": "2026-11-08",
   "reason": "nothing confirms it"
+ },
+ "96488ce4-0601-11e8-ae97-52543be04c81": {
+  "name": "XERC-FM 97.7 \"Radio Centro\" Mexico City, DF",
+  "homepage": "http://977.mx/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
  },
  "f638c58a-dddd-4827-a672-f6440f0f5a95": {
   "name": "La Tremenda (Durango) - 96.5 FM - XHDNG-FM - Grupo Garza Limón - Durango, DG",
@@ -7509,18 +7665,6 @@
   "checked": "2026-12-09",
   "reason": "none in its country"
  },
- "9648ae87-0601-11e8-ae97-52543be04c81": {
-  "name": "XEH-AM 1420 \"La H\" Monterrey, NL",
-  "homepage": "http://radiocentro.com/directorio",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "4d527313-d46e-4241-b5c9-144d7e06c67c": {
-  "name": "La Más Perrona (Tarandacuao) - 1670 AM - XECSCA-AM - Tarandacuao, Guanajuato",
-  "homepage": "https://stream.zeno.fm/1hx16v1rg48uv",
-  "checked": "2026-11-08",
-  "reason": "nothing confirms it"
- },
  "197cee05-5ea5-49af-be7f-0737dddfe630": {
   "name": "Vibe FM (Guadalajara) - 107.5 FM - XHVOZ-FM - Grupo Audiorama Comunicaciones - Guadalajara, JC",
   "homepage": "http://www.audioramaguadalajara.mx/Vibe/",
@@ -7536,6 +7680,18 @@
  "9fb8a2e7-b1cb-11e8-afe1-52543be04c81": {
   "name": "Radio Tulum",
   "homepage": "http://www.radiotulum.com/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "4d527313-d46e-4241-b5c9-144d7e06c67c": {
+  "name": "La Más Perrona (Tarandacuao) - 1670 AM - XECSCA-AM - Tarandacuao, Guanajuato",
+  "homepage": "https://stream.zeno.fm/1hx16v1rg48uv",
+  "checked": "2026-11-08",
+  "reason": "nothing confirms it"
+ },
+ "9648ae87-0601-11e8-ae97-52543be04c81": {
+  "name": "XEH-AM 1420 \"La H\" Monterrey, NL",
+  "homepage": "http://radiocentro.com/directorio",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -7563,6 +7719,12 @@
   "checked": "2026-11-23",
   "reason": "no station of that name"
  },
+ "9b724365-3eba-4907-815e-63bbd14c224f": {
+  "name": "Voces (Acapulco) - 92.1 FM - XHACD-FM - Grupo Audiorama Comunicaciones - Acapulco, GR",
+  "homepage": "http://www.audioramaguerrero.mx/retro/",
+  "checked": "2026-11-08",
+  "reason": "none in its country"
+ },
  "e9f281c9-15af-47bd-95c8-d1d71e76a812": {
   "name": "LA TREMENDA 560 (Santiago Papasquiaro) - 560 AM - XESRD-AM - Grupo Garza Limón - Santiago Papasquiaro, Durango",
   "homepage": "https://santiago.latremenda.com.mx/",
@@ -7580,12 +7742,6 @@
   "homepage": "http://radiotime.com/",
   "checked": "2026-11-09",
   "reason": "nothing confirms it"
- },
- "d5a20354-a919-43d6-a008-e9fedab20e21": {
-  "name": "Vida (Acapulco) - 89.7 FM - XHKJ-FM - Grupo Audiorama Comunicaciones - Acapulco, Guerrero",
-  "homepage": "https://www.facebook.com/Vida897Aca",
-  "checked": "2026-12-11",
-  "reason": "none in its country"
  },
  "642cd7de-cf8c-4ca6-bc85-a7794682d05f": {
   "name": "La Acerera (Monclova) - 88.1 FM / 560 AM - XHGIK-FM / XEGIK-AM - Grupo Kamar - Monclova, CO",
@@ -7605,10 +7761,10 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "9b724365-3eba-4907-815e-63bbd14c224f": {
-  "name": "Voces (Acapulco) - 92.1 FM - XHACD-FM - Grupo Audiorama Comunicaciones - Acapulco, GR",
-  "homepage": "http://www.audioramaguerrero.mx/retro/",
-  "checked": "2026-11-08",
+ "d5a20354-a919-43d6-a008-e9fedab20e21": {
+  "name": "Vida (Acapulco) - 89.7 FM - XHKJ-FM - Grupo Audiorama Comunicaciones - Acapulco, GR",
+  "homepage": "http://www.audioramaguerrero.mx/vida/",
+  "checked": "2026-12-11",
   "reason": "none in its country"
  },
  "1d90bbc3-02e4-48c1-9d85-81a2a4bbc782": {
@@ -7620,6 +7776,12 @@
  "ec3a970a-21c6-4a08-a0dd-272a510ff288": {
   "name": "Super Stereo Miled 98.9 FM Toluca",
   "homepage": "https://tunein.com/radio/Miled-Radio-Toluca-989-s16641/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "d1e4a9c5-462b-4e7b-a319-d33a1e1d0fd5": {
+  "name": "Super Stereo Miled 1510 AM Guadalajara",
+  "homepage": "https://tunein.com/radio/Miled-Radio-Guadalajara-1510-s200797/?lang=es",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -7659,12 +7821,6 @@
   "checked": "2026-11-09",
   "reason": "no station of that name"
  },
- "d1e4a9c5-462b-4e7b-a319-d33a1e1d0fd5": {
-  "name": "Super Stereo Miled 1510 AM Guadalajara",
-  "homepage": "https://tunein.com/radio/Miled-Radio-Guadalajara-1510-s200797/?lang=es",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "6f1c9e75-9630-412d-b3e1-aee085cf91a7": {
   "name": "La Ke Buena Acapulco 98.5 FM",
   "homepage": "https://radiocanon.com.mx/",
@@ -7681,6 +7837,12 @@
   "name": "La Guapachosa 96.7 FM San Antonio la isla",
   "homepage": "http://laguapachozafm967.mex.tl/",
   "checked": "2026-11-09",
+  "reason": "no station of that name"
+ },
+ "2108dda1-10b5-4c14-a042-1e608b3def39": {
+  "name": "melyh radio",
+  "homepage": "https://stream.zeno.fm/e2gvuhrbvmavv",
+  "checked": "2026-11-08",
   "reason": "no station of that name"
  },
  "d8c5d0b4-bbec-4b0a-a75b-4fd6998ce6a9": {
@@ -7707,33 +7869,15 @@
   "checked": "2026-11-28",
   "reason": "no station of that name"
  },
- "2108dda1-10b5-4c14-a042-1e608b3def39": {
-  "name": "melyh radio",
-  "homepage": "https://stream.zeno.fm/e2gvuhrbvmavv",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "8728b72c-fa95-4a01-8fbd-5b04189c63b2": {
-  "name": "Switch 88.9 FM Mazatlán",
-  "homepage": "https://zeno.fm/radio/mzt-switch-88-9-fm-xhfil/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "80d4af82-d206-4b34-9928-52b4a5514131": {
-  "name": "Cumbia Sonidera Radio",
-  "homepage": "https://jm8n.net/",
-  "checked": "2026-12-07",
-  "reason": "none in its country"
- },
  "3bb4fb90-f9bd-4217-8aed-25b5c7538405": {
   "name": "Sonora Grupera 91.7 Ciudad Obregón",
   "homepage": "https://www.sonoragrupera.mx/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "4e567b62-ec0a-44b8-bbcd-ade2e464d532": {
-  "name": "WRadio Fresnillo 94.3 FM",
-  "homepage": "https://radiocanon.com.mx/",
+ "8728b72c-fa95-4a01-8fbd-5b04189c63b2": {
+  "name": "Switch 88.9 FM Mazatlán",
+  "homepage": "https://zeno.fm/radio/mzt-switch-88-9-fm-xhfil/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -7749,16 +7893,28 @@
    "why": "website, only one of that name"
   }
  },
- "bf14c444-be60-47a5-8f33-cb5493e117c3": {
-  "name": "sonorizados kids",
-  "homepage": "https://sonorizados.com/",
-  "checked": "2026-11-28",
-  "reason": "no station of that name"
+ "80d4af82-d206-4b34-9928-52b4a5514131": {
+  "name": "Cumbia Sonidera Radio",
+  "homepage": "https://jm8n.net/",
+  "checked": "2026-12-07",
+  "reason": "none in its country"
  },
  "239ac012-ba58-4b32-930e-ab17a181d4cd": {
   "name": "MAS QUE RADIO 97.7 (Calvillo) - 97.7 FM - XHCIF-FM - Comunicación Integral para la Familia, A.C. (Ags Now) - Calvillo, Aguascalientes",
   "homepage": "https://masqueradio.com.mx/",
   "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "4e567b62-ec0a-44b8-bbcd-ade2e464d532": {
+  "name": "WRadio Fresnillo 94.3 FM",
+  "homepage": "https://radiocanon.com.mx/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "bf14c444-be60-47a5-8f33-cb5493e117c3": {
+  "name": "sonorizados kids",
+  "homepage": "https://sonorizados.com/",
+  "checked": "2026-11-28",
   "reason": "no station of that name"
  },
  "c1356023-c5e2-4082-824b-e5912832f956": {
@@ -7827,12 +7983,6 @@
   "checked": "2026-11-09",
   "reason": "no station of that name"
  },
- "4cc25456-50e1-4835-aa35-5f276e5ac636": {
-  "name": "Radio Crystal 1240 AM",
-  "homepage": "https://streema.com/radios/Cambio_1240_XEWG",
-  "checked": "2026-11-09",
-  "reason": "no station of that name"
- },
  "85dab141-0a9a-4844-92cd-04c4344d3967": {
   "name": "90.1 Mas Que Radio (Aguascalientes) - 90.1 FM - XHPEFD-FM - Comunicación Integral para la Familia, A.C. - Aguascalientes, Aguascalientes",
   "homepage": "https://masqueradio.com.mx/",
@@ -7843,6 +7993,12 @@
   "name": "RADIO DISNEY 92.9 (Puebla) - 92.9 FM - XHECD-FM - Grupo Oro Comunicaciones - Puebla, Puebla",
   "homepage": "https://mx.radiodisney.com/",
   "checked": "2026-12-01",
+  "reason": "no station of that name"
+ },
+ "4cc25456-50e1-4835-aa35-5f276e5ac636": {
+  "name": "Radio Crystal 1240 AM",
+  "homepage": "https://streema.com/radios/Cambio_1240_XEWG",
+  "checked": "2026-11-09",
   "reason": "no station of that name"
  },
  "c87ffe7b-74e3-4713-a235-33b3ed375a37": {
@@ -7881,15 +8037,15 @@
   "checked": "2026-11-08",
   "reason": "none in its country"
  },
- "f96b2ae2-fe8c-4248-a92d-3c86ebc8f50c": {
-  "name": "yamanakako from Fuji Iyashinomori Woodland Study Center, The University of Tokyo Forests (Yamanakako, Yamanashi)",
-  "homepage": "http://cyberforest.nenv.k.u-tokyo.ac.jp/#contact",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "53e7d317-c9e8-4054-87a4-2e21893e80cc": {
   "name": "J-Club Powerplay HipHop(Asia DREAM Radio)",
   "homepage": "http://asiadreamradio.torontocast.stream/stations/en/index.html",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "f96b2ae2-fe8c-4248-a92d-3c86ebc8f50c": {
+  "name": "yamanakako from Fuji Iyashinomori Woodland Study Center, The University of Tokyo Forests (Yamanakako, Yamanashi)",
+  "homepage": "http://cyberforest.nenv.k.u-tokyo.ac.jp/#contact",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -7947,16 +8103,16 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "648046fd-ae65-4ae7-87d8-eb97251a0e4b": {
-  "name": "#Architectural*Noise",
-  "homepage": "https://architectural-n.net/",
-  "checked": "2026-12-07",
-  "reason": "no station of that name"
- },
  "df94deb1-1118-4ddd-a554-a92f35852eba": {
   "name": "Future Groove FM",
   "homepage": "https://streamer.radio.co/",
   "checked": "2026-12-04",
+  "reason": "no station of that name"
+ },
+ "648046fd-ae65-4ae7-87d8-eb97251a0e4b": {
+  "name": "#Architectural*Noise",
+  "homepage": "https://architectural-n.net/",
+  "checked": "2026-12-07",
   "reason": "no station of that name"
  },
  "62fe030a-f1fa-465c-a355-351f8143871d": {
@@ -8075,6 +8231,12 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
+ "b155ea05-864c-475d-b53c-8db16bef2ef3": {
+  "name": "IMC Country Radio",
+  "homepage": "https://www.imccountryradio.com/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
  "b0af7879-39e0-4607-947b-d23a499aa03d": {
   "name": "SYN FM",
   "homepage": "http://syn.org.au/",
@@ -8086,12 +8248,6 @@
    "logo": "https://cdn-profiles.tunein.com/s7609/images/logoq.png?t=638095031310000000",
    "why": "website"
   }
- },
- "b155ea05-864c-475d-b53c-8db16bef2ef3": {
-  "name": "IMC Country Radio",
-  "homepage": "https://www.imccountryradio.com/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
  },
  "7a24c0fa-0935-4e1c-8f00-29ee733b05d3": {
   "name": "Led Zeppelin",
@@ -8214,15 +8370,15 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "fb565b3b-2bd4-4b23-b9b5-6d705b3e29ff": {
-  "name": "Or FM 89.6 Orkadiéré",
-  "homepage": "https://zeno.fm/radio/orfmsenegal/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "ccacc8a2-42b6-4c37-8aff-949c05ea12c8": {
   "name": "RTS Matam 89.1",
   "homepage": "https://www.rts.sn/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "fb565b3b-2bd4-4b23-b9b5-6d705b3e29ff": {
+  "name": "Or FM 89.6 Orkadiéré",
+  "homepage": "https://zeno.fm/radio/orfmsenegal/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -8268,6 +8424,30 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
+ "9deeccf4-6cb4-4533-bfad-6cc6d8b0594e": {
+  "name": "Alpha Blondy FM",
+  "homepage": "http://alphablondyfm.ci/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "2fa94d92-b8c9-471e-ae87-546530b29392": {
+  "name": "Savannah FM",
+  "homepage": "https://zeno.fm/radio/savannah-fm-7jyl/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "879a7652-413e-4685-831f-3e1f0cec5a00": {
+  "name": "Radio Elohim",
+  "homepage": "https://zeno.fm/radio/radio-elohim-tqyg/",
+  "checked": "2026-11-08",
+  "reason": "none in its country"
+ },
+ "86c1cbe5-e50b-4adc-ac10-b9060fbf4aa7": {
+  "name": "Luli Radio",
+  "homepage": "https://zeno.fm/radio/luli-radio/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
  "f2e1a40d-6bf1-49b7-bf8f-e7d74c964247": {
   "name": "Adoration Matinale",
   "homepage": "http://www.radioadorationmatinale.ci/",
@@ -8280,21 +8460,9 @@
   "checked": "2026-11-08",
   "reason": "none in its country"
  },
- "9deeccf4-6cb4-4533-bfad-6cc6d8b0594e": {
-  "name": "Alpha Blondy FM",
-  "homepage": "http://alphablondyfm.ci/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "86c1cbe5-e50b-4adc-ac10-b9060fbf4aa7": {
-  "name": "Luli Radio",
-  "homepage": "https://zeno.fm/radio/luli-radio/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
- "2fa94d92-b8c9-471e-ae87-546530b29392": {
-  "name": "Savannah FM",
-  "homepage": "https://zeno.fm/radio/savannah-fm-7jyl/",
+ "9b46f15b-6dab-4e7a-9b5f-aa36716b0b5e": {
+  "name": "Radio Tropic1 Korhogo",
+  "homepage": "https://zeno.fm/radio/radio-tropic1-korogho/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -8304,33 +8472,21 @@
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "879a7652-413e-4685-831f-3e1f0cec5a00": {
-  "name": "Radio Elohim",
-  "homepage": "https://zeno.fm/radio/radio-elohim-tqyg/",
-  "checked": "2026-11-08",
-  "reason": "none in its country"
- },
- "9b46f15b-6dab-4e7a-9b5f-aa36716b0b5e": {
-  "name": "Radio Tropic1 Korhogo",
-  "homepage": "https://zeno.fm/radio/radio-tropic1-korogho/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "4b9b6a49-9043-4464-b7fe-81fe98d9b3df": {
   "name": "Radio Tchrato",
   "homepage": "https://zeno.fm/radio/radio-tchrato-daloa/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "af095952-3f9e-46ba-8b36-5738649b3155": {
-  "name": "Radio Media + CI Bouaké",
-  "homepage": "https://zeno.fm/radio/radio-media-bouake/",
-  "checked": "2026-11-08",
-  "reason": "no station of that name"
- },
  "bf6c4f55-93e9-4af6-93f8-fbb2e515fbff": {
   "name": "La Voix d'Azaguié",
   "homepage": "https://zeno.fm/radio/la-voix-d-azaguie/",
+  "checked": "2026-11-08",
+  "reason": "no station of that name"
+ },
+ "af095952-3f9e-46ba-8b36-5738649b3155": {
+  "name": "Radio Media + CI Bouaké",
+  "homepage": "https://zeno.fm/radio/radio-media-bouake/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
@@ -8604,17 +8760,23 @@
   "checked": "2026-12-04",
   "reason": "no station of that name"
  },
+ "0110fa0a-7da9-4558-88e3-6534edee71dd": {
+  "name": "TWR Africa",
+  "homepage": "https://iceant.antfarm.co.za/",
+  "checked": "2026-12-04",
+  "reason": "nothing confirms it"
+ },
  "1b3437e8-cccb-4766-a422-7ef9b0d3dcba": {
   "name": "CAPE COAST RADIO",
   "homepage": "https://www.capecoastradio.co.za/",
   "checked": "2026-11-08",
   "reason": "no station of that name"
  },
- "0110fa0a-7da9-4558-88e3-6534edee71dd": {
-  "name": "TWR Africa",
-  "homepage": "https://iceant.antfarm.co.za/",
-  "checked": "2026-12-04",
-  "reason": "nothing confirms it"
+ "b6b1aa50-d4d7-4493-b74b-e0e5da9a0715": {
+  "name": "Lebombo Radio Channel",
+  "homepage": "https://tinyurl.com/Lebombo-radio",
+  "checked": "2026-12-11",
+  "reason": "no station of that name"
  },
  "13753f27-f094-42ac-a3d2-6ef7e634e4ee": {
   "name": "Radio Free Tankwa",
@@ -8634,6 +8796,12 @@
   "checked": "2026-12-04",
   "reason": "no station of that name"
  },
+ "7acbb5af-da76-445e-82da-5f6b5443791d": {
+  "name": "Vuma FM",
+  "homepage": null,
+  "checked": "2026-12-06",
+  "reason": "no station of that name"
+ },
  "b174ddd5-56e8-46be-ae98-c51ade70d7ed": {
   "name": "Radio Cape Pulpit",
   "homepage": null,
@@ -8644,12 +8812,6 @@
   "name": "90.6 FM",
   "homepage": "https://albert.antfarm.co.za/",
   "checked": "2026-12-04",
-  "reason": "no station of that name"
- },
- "7acbb5af-da76-445e-82da-5f6b5443791d": {
-  "name": "Vuma FM",
-  "homepage": null,
-  "checked": "2026-12-06",
   "reason": "no station of that name"
  },
  "7d91876d-7035-40ba-a434-c2e74d8374ca": {
@@ -8664,196 +8826,100 @@
   "checked": "2026-11-16",
   "reason": "nothing confirms it"
  },
- "4ff45fd0-1ecb-4611-8d2d-38ff54dfcd54": {
-  "name": "5 Rivers radio",
-  "homepage": "https://onlineradiobox.com/json/uk/5rivers/play?platform=web",
+ "960cfee5-0601-11e8-ae97-52543be04c81": {
+  "name": "Christian Rock Dot Net",
+  "homepage": "https://www.christianrock.net/",
   "checked": "2026-12-11",
   "reason": "no station of that name"
  },
- "f21294c9-5c03-4d65-9400-3b030a4d0678": {
-  "name": "Angry Kids 24-7 Radio",
-  "homepage": "https://streaming.live365.com/",
+ "96147f07-0601-11e8-ae97-52543be04c81": {
+  "name": "Christian Power Praise Dot Net",
+  "homepage": "https://www.christianpowerpraise.net/",
   "checked": "2026-12-11",
   "reason": "no station of that name"
  },
- "7094b698-b1ac-4f08-a6cd-ac35f906765d": {
-  "name": "CNN International",
-  "homepage": "https://www.cnn.com/",
+ "962caa2a-0601-11e8-ae97-52543be04c81": {
+  "name": "Christian Hard Rock Dot Net",
+  "homepage": "https://www.christianhardrock.net/",
+  "checked": "2026-12-11",
+  "reason": "no station of that name"
+ },
+ "f957a66c-9ed9-4d96-8878-0f6ca24504ec": {
+  "name": "CRnet Hard Rock (128)",
+  "homepage": "https://www.christianhardrock.net/",
+  "checked": "2026-12-11",
+  "reason": "no station of that name"
+ },
+ "d05e5dec-57e1-11ea-be63-52543be04c81": {
+  "name": "JAZZ & CHILL",
+  "homepage": "http://salalondon.ddns.net:8002/;.m3u",
+  "checked": "2026-12-11",
+  "reason": "none in its country"
+ },
+ "fc00e0c5-8876-4926-bf51-c0f70b11fc9e": {
+  "name": "Mint Radio",
+  "homepage": "https://www.mint.be/player/",
   "checked": "2026-12-11",
   "match": {
-   "id": "s292162",
-   "name": "CNN International",
-   "location": "Atlanta, GA",
-   "logo": "https://cdn-profiles.tunein.com/s292162/images/logoq.png?t=636314004271670000",
-   "why": "only one of that name"
-  }
- },
- "109338aa-a5fb-4c1b-a0cc-78961a55324c": {
-  "name": "joe easy",
-  "homepage": "https://streams.radio.dpgmedia.cloud/redirect/joe_easy/aac",
-  "checked": "2026-12-11",
-  "reason": "nothing confirms it"
- },
- "5f1da2ec-e53e-45e3-9df4-54622bb90537": {
-  "name": "Qmusic Q-Allstars",
-  "homepage": "https://qmusic.be/",
-  "checked": "2026-12-11",
-  "reason": "no station of that name"
- },
- "7bd23fe4-3173-4cd5-a548-fe0be1495342": {
-  "name": "Willy Class X",
-  "homepage": "https://www.willy.radio/",
-  "checked": "2026-12-11",
-  "match": {
-   "id": "s322560",
-   "name": "Willy Class X",
-   "location": "België, Belgium",
-   "logo": "https://cdn-profiles.tunein.com/s322560/images/logoq.jpg?t=638060065740000000",
-   "why": "website, only one of that name"
-  }
- },
- "a1ec55ee-e8fe-416c-9ee3-dc174bb4d186": {
-  "name": "Q Music België",
-  "homepage": "https://www.s-music.be/",
-  "checked": "2026-12-11",
-  "reason": "nothing confirms it"
- },
- "053cc818-fc17-41cd-9447-c3f38264dd91": {
-  "name": "Willy Classix",
-  "homepage": "https://www.willy.radio/",
-  "checked": "2026-12-11",
-  "reason": "no station of that name"
- },
- "8e34646d-479e-451c-9bee-c3bb3cffad4f": {
-  "name": "Joe - Top 2000",
-  "homepage": "https://streams.radio.dpgmedia.cloud/redirect/top2000/mp3",
-  "checked": "2026-12-11",
-  "reason": "nothing confirms it"
- },
- "df6ff128-2c5f-4052-8398-3ca77b0dc6e4": {
-  "name": "JOE Christmas",
-  "homepage": "https://joe.be/luister/joe_christmas",
-  "checked": "2026-12-11",
-  "reason": "no station of that name"
- },
- "cdf1baaf-ed22-41c5-8c9e-90b4133fda8f": {
-  "name": "Joe 80s & 90s",
-  "homepage": "https://joe.be/luister/joe_80s_90s",
-  "checked": "2026-12-11",
-  "match": {
-   "id": "s308764",
-   "name": "JOE 80s & 90s",
-   "location": "Belgium",
-   "logo": "https://cdn-profiles.tunein.com/s308764/images/logoq.jpg?t=638350446900000000",
-   "why": "website, only one of that name"
-  }
- },
- "53317636-6b4d-4a76-91e1-d983022aba18": {
-  "name": "Qmusic Maximum Hits",
-  "homepage": "https://qmusic.be/",
-  "checked": "2026-12-11",
-  "reason": "no station of that name"
- },
- "1a6b6947-09e1-4f18-8494-214589bcd681": {
-  "name": "Joe Lage Landen",
-  "homepage": "https://joe.be/luister/joe_lage_landen",
-  "checked": "2026-12-11",
-  "match": {
-   "id": "s308765",
-   "name": "JOE Lage Landen",
-   "location": "Belgium",
-   "logo": "https://cdn-profiles.tunein.com/s308765/images/logoq.jpg?t=638350447610000000",
-   "why": "website, only one of that name"
-  }
- },
- "01c848bc-d6a3-41b9-9683-57b0e471c340": {
-  "name": "Radio Noordzee Info",
-  "homepage": "https://www.radionoordzee105.be/info/",
-  "checked": "2026-12-11",
-  "reason": "no station of that name"
- },
- "6b2d6960-c77c-41ac-9ea7-6ff236ee9bf8": {
-  "name": "Qmusic Foute Radio",
-  "homepage": "https://qmusic.be/",
-  "checked": "2026-12-11",
-  "reason": "no station of that name"
- },
- "283ff0b4-6fcf-4178-be8c-bded51c0a374": {
-  "name": "Noordzee Gold",
-  "homepage": "https://www.radionoordzee105.be/gold/",
-  "checked": "2026-12-11",
-  "match": {
-   "id": "s366243",
-   "name": "Noordzee Gold",
-   "location": "Bruges, Belgium",
-   "logo": "https://cdn-profiles.tunein.com/s366243/images/logoq.png?t=639325144630000000",
-   "why": "website, only one of that name"
-  }
- },
- "63dd5d75-855f-4e7e-9570-b8d3b338c016": {
-  "name": "Perfect Deep Radio",
-  "homepage": "https://perfect-radio.com/perfect-deephouse.html",
-  "checked": "2026-12-11",
-  "reason": "no station of that name"
- },
- "dd9fbcab-d09e-4463-ae02-b06a86b76721": {
-  "name": "Radio Noordzee (192k)",
-  "homepage": "https://www.radionoordzee105.be/",
-  "checked": "2026-12-11",
-  "match": {
-   "id": "s265672",
-   "name": "Noordzee",
-   "location": "Oostende, Belgium",
-   "logo": "https://cdn-profiles.tunein.com/s265672/images/logoq.png?t=638427387200000000",
+   "id": "s343739",
+   "name": "Mint",
+   "location": "Brussels, Belgium",
+   "logo": "https://cdn-profiles.tunein.com/s343739/images/logoq.jpg?t=638840383090000000",
    "why": "website"
   }
  },
- "2ab0f7aa-6360-4449-9a6d-2d93a9d51213": {
-  "name": "Music Radio Zen",
-  "homepage": "https://musicradio.ai/",
+ "b69e9a65-f57a-4914-bea9-95c3afc3dc6c": {
+  "name": "Nova Cerro Azul FM 87,9",
+  "homepage": "https://www.cerroazulfm.com.br/",
   "checked": "2026-12-11",
   "reason": "none in its country"
  },
- "623ba9ed-7af1-11ea-8a3b-52543be04c81": {
-  "name": "Rekord Radio Świętokrzyskie",
-  "homepage": "https://pl-pl.facebook.com/rekord.swietokrzyskie",
+ "772b95cf-31e8-41f9-bad3-a2da08495e39": {
+  "name": "Oldpop Cafe",
+  "homepage": "https://oldpopcafe.net/",
   "checked": "2026-12-11",
   "reason": "no station of that name"
  },
- "913ad0d1-dbc9-4946-9035-6185387beedf": {
-  "name": "Rádio Marano FM",
-  "homepage": "https://www.maranofm.com/",
+ "8e068903-fbf8-4fac-aa9d-08b2b8d5eb47": {
+  "name": "Classic Odyssey",
+  "homepage": "https://www.inlive.co.kr/",
   "checked": "2026-12-11",
   "reason": "no station of that name"
  },
- "9619360d-0601-11e8-ae97-52543be04c81": {
-  "name": "Rádio Cidade Hoje",
-  "homepage": "http://cidadehoje.pt/wp/",
+ "1cedd673-4904-412b-aed2-6eca20cb2240": {
+  "name": "WOWCCM",
+  "homepage": "https://wowccm.net/",
+  "checked": "2026-12-11",
+  "reason": "no station of that name"
+ },
+ "0164bed4-d071-4b85-bc61-dd2f29783c64": {
+  "name": "K-Meat",
+  "homepage": "http://kmeat.net/",
+  "checked": "2026-12-11",
+  "reason": "no station of that name"
+ },
+ "aa142832-195f-4873-a382-1283b74f64e2": {
+  "name": "Vida (Acapulco) - 89.7 FM - XHKJ-FM - Grupo Audiorama Comunicaciones - Acapulco, Guerrero",
+  "homepage": "https://www.facebook.com/Vida897Aca",
+  "checked": "2026-12-11",
+  "reason": "none in its country"
+ },
+ "fbb6eeb9-e895-4c69-ba15-9442b21dfb4d": {
+  "name": "Rhythm FM",
+  "homepage": "https://rhythm937.com/",
+  "checked": "2026-12-11",
+  "reason": "none in its country"
+ },
+ "9bb4c812-be47-49ff-a199-5c112ef70f26": {
+  "name": "Power 98 Love Songs",
+  "homepage": "https://camokakis.sg/",
   "checked": "2026-12-11",
   "match": {
-   "id": "s82196",
-   "name": "Radio Cidade Hoje",
-   "location": "Porto, Portugal",
-   "logo": "https://cdn-radiotime-logos.tunein.com/s82196q.png",
+   "id": "s3102",
+   "name": "Power 98 Love Songs",
+   "location": "Bukit Merah Estate, Singapore",
+   "logo": "https://cdn-profiles.tunein.com/s3102/images/logoq.jpg?t=638259805800000000",
    "why": "website, only one of that name"
   }
- },
- "cf6bf421-9e11-406d-aed9-470c1217039d": {
-  "name": "Rádio Hits Sertanejo",
-  "homepage": "https://stm.srvgarcia.com.br/",
-  "checked": "2026-12-11",
-  "reason": "no station of that name"
- },
- "b6b1aa50-d4d7-4493-b74b-e0e5da9a0715": {
-  "name": "Lebombo Radio Channel",
-  "homepage": "https://tinyurl.com/Lebombo-radio",
-  "checked": "2026-12-11",
-  "reason": "no station of that name"
- },
- "53d8598e-8222-4e75-a09d-2e630f211f08": {
-  "name": "Vida (Acapulco) - 89.7 FM - XHKJ-FM - Grupo Audiorama Comunicaciones - Acapulco, GR",
-  "homepage": "http://www.audioramaguerrero.mx/vida/",
-  "checked": "2026-12-11",
-  "reason": "none in its country"
  }
 }
